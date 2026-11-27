@@ -70,3 +70,7 @@ sources:
     covers: [xml-structure]
   - url: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/long-context-tips
     covers: [xml-structure]
+  - url: https://platform.claude.com/docs/en/release-notes/overview
+    covers: [opus-5-5-runtime, sonnet-haiku-5-5-runtime, fable-5-runtime]
+    fetched: "2026-11-28"
+    note: "11/28 원문 확인(앞 약 26%): 최신 11/23·11/20 Enterprise Analytics API 수정, 11/17 Linked billing 베타, 11/09 Fable 5.2·Mythos 5.2 출시. 11/23 claude-opus-4-5 deprecated(2027-01-22 은퇴)는 서브에이전트 보고 기준. 11/09 이후 신규 모델 없음"

@@ -41,9 +41,9 @@ sources:
     note: "공식 문서 인덱스에서 FLUX 3 Image 현행 prompting 페이지와 FLUX.2/FLUX 3 API 페이지 존재 확인"
   - url: https://docs.bfl.ai/release-notes.md
     covers: [editing-and-runtime]
-    fetched: "2026-11-21"
+    fetched: "2026-11-28"
     applies_to: "FLUX 3 Image (2026-10-22 custom sizes·match_input), FLUX 3 Image Klein (2026-10-15)"
-    note: "10/01 이후 공지 2건만 있음. 10/22 width·height·resolution match_input·4MP 참조 한도, 10/15 Klein 가중치 ID·가격·참조 10개. 변경 없는 항목은 공지에 없음으로 확인. 삭제·은퇴 공지 없음."
+    note: "11/28 원문 전체 확인: 최신 항목 2026-10-22(FLUX 3 Image 크기 옵션), 이후 항목 없음. 10/01 이후 공지 2건만 있음. 10/22 width·height·resolution match_input·4MP 참조 한도, 10/15 Klein 가중치 ID·가격·참조 10개. 변경 없는 항목은 공지에 없음으로 확인. 삭제·은퇴 공지 없음."
   - url: https://docs.bfl.ml/flux_3/flux3_image_klein.md
     covers: [prompt-composition, editing-and-runtime]
     fetched: "2026-11-21"

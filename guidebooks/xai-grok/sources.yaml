@@ -13,12 +13,12 @@ sources:
     fetched: "2026-09-03"
   - url: https://docs.x.ai/developers/models
     covers: [grok-4.6-runtime]
-    fetched: "2026-11-21"
-    note: "11/21 재확인: 텍스트 모델 grok-4.7(500k)·4.6·4.5·4.3·4.20 계열·grok-build-0.1 표시. 'grok-build-0.1'은 릴리스 노트에서 11/19 EOL이라 목록과 충돌(미해결, 카드 미반영). 지원 effort·기본값은 페이지에 없음. grok-voice-*·grok-imagine-* 목록은 이 가이드 범위 밖. 이전 10/14: 공식 모델 목록과 flagship 선택 권고"
+    fetched: "2026-11-28"
+    note: "11/28 재열람(서브에이전트 요약): grok-4.7·4.6·4.5(500k), grok-4.3·4.20 계열(1M) 표시, grok-build-0.1 항목은 사라져 11/21의 목록 충돌은 해소. 11/21 메모(아래)는 당시 기록이다. 11/21 재확인: 텍스트 모델 grok-4.7(500k)·4.6·4.5·4.3·4.20 계열·grok-build-0.1 표시. 'grok-build-0.1'은 릴리스 노트에서 11/19 EOL이라 목록과 충돌(미해결, 카드 미반영). 지원 effort·기본값은 페이지에 없음. grok-voice-*·grok-imagine-* 목록은 이 가이드 범위 밖. 이전 10/14: 공식 모델 목록과 flagship 선택 권고"
   - url: https://docs.x.ai/release-notes
     covers: [grok-4.6-runtime, tools-and-search]
-    fetched: "2026-11-21"
-    note: "10/14 이후 항목: grok-build-0.1 EOL 2026-11-19, grok-imagine-image-quality 11/02 retire(범위 밖), grok-voice-3.0·grok-voice-2.0 deprecated(범위 밖), custom moderation guidelines 배열(날짜가 'October'로만 표기돼 정확한 날짜 미확인). 4.7 항목(9월 출시, 500k, effort low/medium/high 기본/xhigh, Fast는 공개 API 아님)과 4.6 출시(8월)는 카드와 일치. 신규 텍스트 LLM 없음"
+    fetched: "2026-11-28"
+    note: "11/28 원문 전체 확인: 11월 항목은 grok-build-0.1 EOL(11/19)과 grok-imagine-image-quality 은퇴뿐, 신규 텍스트 모델 없음. 10/14 이후 항목: grok-build-0.1 EOL 2026-11-19, grok-imagine-image-quality 11/02 retire(범위 밖), grok-voice-3.0·grok-voice-2.0 deprecated(범위 밖), custom moderation guidelines 배열(날짜가 'October'로만 표기돼 정확한 날짜 미확인). 4.7 항목(9월 출시, 500k, effort low/medium/high 기본/xhigh, Fast는 공개 API 아님)과 4.6 출시(8월)는 카드와 일치. 신규 텍스트 LLM 없음"
   - url: https://docs.x.ai/developers/models/grok-4.7
     covers: [grok-4.6-runtime]
     fetched: "2026-11-21"

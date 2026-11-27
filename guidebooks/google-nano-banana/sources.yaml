@@ -17,8 +17,8 @@ sources:
     note: "2026-10-06 Nano Banana 2.1 GA 및 gemini-3.1-flash-image deprecated/마이그레이션 공지"
   - url: https://aistudio.google.com/docs/changelog
     covers: [grounding-and-specs]
-    fetched: "2026-11-21"
-    note: "ai.google.dev/gemini-api/docs/changelog의 301 이동처. 10/14 이후 이미지 모델 항목 없음(10/26~11/19 항목은 영상 Gemini Omni 1.2 Flash 11/05, 텍스트·분류 모델들). Imagen 종료 공지는 2026-06이며 이 가이드북 범위 밖. 10/06 Nano Banana 2.1 공지는 이전 기록과 동일."
+    fetched: "2026-11-28"
+    note: "11/28 원문 확인(앞 약 55%): 최신 11/19 Genie 4 GA, 11/18 Gemini 4 Neon GA, 11/17 3.5 Transcribe 음성 편집 — 11/19 이후 항목 없음. 이미지 모델 신규 없음. ai.google.dev/gemini-api/docs/changelog의 301 이동처. 10/14 이후 이미지 모델 항목 없음(10/26~11/19 항목은 영상 Gemini Omni 1.2 Flash 11/05, 텍스트·분류 모델들). Imagen 종료 공지는 2026-06이며 이 가이드북 범위 밖. 10/06 Nano Banana 2.1 공지는 이전 기록과 동일."
   - url: https://aistudio.google.com/docs/image-generation
     covers: [prompt-structure, editing-and-references, text-rendering, grounding-and-specs]
     fetched: "2026-11-21"

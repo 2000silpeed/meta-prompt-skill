@@ -190,3 +190,26 @@ Ideogram 4.6의 존재는 공식 원문에서 다시 확인했다. 나머지 날
 검증 범위: 위 항목과 관련 카드만 대조했고, registry의 `last_verified`는 전체 카드를 재확인한 가이드북이 없어 유지했다.
 각 가이드북의 확인 불가 소스는 `sources.yaml`에 적었다. 가이드북 범위 밖 신모델(GPT-Live, Genie 4, FLUX 3 Video,
 Recraft V4.1 등)은 등록하지 않았다. 생성 품질 A/B와 신모델 대상 `/meta-prompt eval`은 실행하지 않았다.
+
+## 2026-11-28 모델 갱신
+
+등록된 16개 가이드북 전체에서 11/21 이후 신모델을 공식 문서로 확인했다. 제공사별 읽기 전용 서브에이전트 6개가 조사했고,
+반영한 두 항목(Qwen 프리뷰 은퇴, MAGI-2)과 Ideogram 4.6 quality 값은 원문 인용으로 다시 확인했다.
+
+- **Qwen**: `qwen4-max-preview` 2026-11-25 은퇴 반영 — 기존 ID는 `qwen4-max`로 자동 라우팅, 표준 요금, 미리보기 할인 종료.
+  별칭은 그대로 두고 카드에 "preview ID를 지정해도 qwen4-max가 응답한다"를 적었다.
+- **Higgsfield**: MAGI-2(`magi_2`, Sand AI 영상, changelog 11월 최상단·일자 미표시) 추가. 카탈로그 get 기준 4~30초·1080p 고정·
+  화면비 6종·오디오 기본 켜짐, 첫 프레임은 참조 미디어와 함께 쓸 수 없음, 참조 이미지 10·영상 5·오디오 5. 별칭은 다른 Higgsfield 전용 모델과 같이 추가하지 않았다.
+- **변경 없음**(연 근거의 최신 항목): GPT·GPT Image(OpenAI changelog 11/24 — chat-latest 갱신·헬스케어 구성만), Codex(CLI 0.172.0, 11/24),
+  Claude(release notes 11/23 — Opus 4.5 은퇴 공지만), Gemini·나노바나나(changelog 11/19), Grok(grok-build-0.1이 목록에서 빠짐),
+  DeepSeek(updates 11/13), GLM(release notes 08/26), Kimi(모델 목록), FLUX(release notes 10/22), Seedream(5.5 Pro 미출시). 주요 changelog의 최신 항목은 원문 인용으로 다시 확인했다.
+- **신모델 공지 확인 못함**: Ideogram(뉴스 페이지는 4.0 한 건, API 개요에 changelog 없음), Seedance(2.5 가이드 일부만, 모델 목록 본문 미확인).
+- **미반영·보류**: Model Studio 목록의 `kimi-k3.1-pro-prime`(11/19)은 Kimi 공식 목록에 없어 보류. Higgsfield changelog의 Editing Room,
+  Property Studio, Short Drama 등은 도구라 라인업에 넣지 않았다. Ideogram 4.6 quality는 API 페이지에 very_low와 기본 medium만 있어
+  기존 메모가 맞았다(네 단계 목록은 Higgsfield UI 표기).
+- **다음 refresh 후보(신모델 아님)**: DeepSeek `safety_check` 파라미터와 thinking 모드 tool_choice 제약, Grok 4.5 xhigh→high 처리와
+  grok-4.3 1M 컨텍스트 표기, Higgsfield 카드의 models_explore `recommend`·get_workflow_instructions 표기(현재 연결에 없음),
+  GPT latest-model의 캐시 TTL 교체 규칙, Gemini 11/19 tool retrieval.
+
+검증 범위: 위 두 항목과 관련 카드만 고쳤고 `last_verified`는 유지했다. registry 주석에 11/28 확인 결과를 적었다. 범위 밖 신모델
+(gpt-live-1.1, Genie 4, qwen-audio-3.1-live, decision-model, Model Studio의 Xing4.1-Preview 등)은 등록하지 않았다. 생성 품질 A/B와 `/meta-prompt eval`은 실행하지 않았다.

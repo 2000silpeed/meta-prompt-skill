@@ -7,8 +7,8 @@ sources:
     note: "11/21 신규: gemini-4-neon 모델 페이지 — ID·1,048,576 입력 컨텍스트·기본 출력 65,536(long decode 1,048,576)·thinking low/medium/high/xhigh(기본값은 페이지에 없음)·explicit caching 미지원·도구 지원. 가격·기본 thinking과 Hydrogen/Carbon 비교는 이 페이지에 없음"
   - url: https://aistudio.google.com/docs/changelog
     covers: [gemini-3-runtime]
-    fetched: "2026-11-21"
-    note: "11/10 Carbon GA, 11/12 Hydrogen GA, 2.5 라우팅 공지(12/01)를 11/16에 확인한 내용 포함. 11/21 재확인: 11/18 Gemini 4 Neon GA(유료 $3/$15 per 1M, thinking 기본 high), 11/19 Genie 4 GA(Gemini API 실시간 세계 생성, 카드 범위 밖), 11/17 Gemini 3.5 Transcribe 음성 편집, 11/12 Hydrogen GA, 11/10 Carbon GA, 11/05 Omni 1.2 Flash GA(영상)"
+    fetched: "2026-11-28"
+    note: "11/28 원문 확인(앞 약 55%): 최신 11/19 Genie 4 GA, 11/18 Gemini 4 Neon GA, 11/17 3.5 Transcribe 음성 편집 — 11/19 이후 항목 없음. 11/10 Carbon GA, 11/12 Hydrogen GA, 2.5 라우팅 공지(12/01)를 11/16에 확인한 내용 포함. 11/21 재확인: 11/18 Gemini 4 Neon GA(유료 $3/$15 per 1M, thinking 기본 high), 11/19 Genie 4 GA(Gemini API 실시간 세계 생성, 카드 범위 밖), 11/17 Gemini 3.5 Transcribe 음성 편집, 11/12 Hydrogen GA, 11/10 Carbon GA, 11/05 Omni 1.2 Flash GA(영상)"
   - url: https://aistudio.google.com/docs/models
     covers: [gemini-3-runtime]
     fetched: "2026-11-21"

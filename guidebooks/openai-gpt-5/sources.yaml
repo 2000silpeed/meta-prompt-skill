@@ -28,8 +28,8 @@ sources:
     note: "시각 이해·컴퓨터 사용·글쓰기, none 포함 effort와 medium 기본값, 툴 호출은 Responses API 필수"
   - url: https://developers.openai.com/api/docs/changelog
     covers: [gpt-6]
-    fetched: "2026-11-21"
-    note: "11/21 재확인: 11/17 gpt-6.2-astra·sol 출시와 Responses 툴 필수, Responses reasoning·instructions 변경, background 창과 Flex 미지원; 11/19 gpt-live-1.1, 11/16 moderation 모델은 이 가이드 범위 밖. 이전 11/09: 11/05 gpt-6-cyber, 10/30 gpt-6-rosalind 반영"
+    fetched: "2026-11-28"
+    note: "11/28 원문 확인(앞 약 46%): 최신 11/24 chat-latest 스냅샷 갱신·헬스케어 모델 구성(gpt-6.2-astra-healthcare 등), 11/19 gpt-live-1.1 — 가이드북 범위의 신규 모델 없음. 11/21 재확인: 11/17 gpt-6.2-astra·sol 출시와 Responses 툴 필수, Responses reasoning·instructions 변경, background 창과 Flex 미지원; 11/19 gpt-live-1.1, 11/16 moderation 모델은 이 가이드 범위 밖. 이전 11/09: 11/05 gpt-6-cyber, 10/30 gpt-6-rosalind 반영"
   - url: https://developers.openai.com/api/docs/models/gpt-6-cyber
     covers: [gpt-6]
     fetched: "2026-11-09"

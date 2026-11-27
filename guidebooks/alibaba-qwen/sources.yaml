@@ -2,12 +2,12 @@ model: alibaba-qwen
 sources:
   - url: https://help.aliyun.com/en/model-studio/qwen4-max
     covers: [qwen3.8-lineup-and-thinking, agentic-and-tools]
-    fetched: "2026-11-21"
-    note: "11/21 열람: qwen4-max 'Latest Model', 1M 컨텍스트, 최대 출력 131072(사고 262144), 텍스트·이미지·영상 입력, 기본 thinking·preserve_thinking true, reasoning_effort high 기본(low/high/xhigh), thinking_budget 기본 131072, OpenAI Chat·Responses·Anthropic 호환 지원. 출시일 항목은 비어 있음; 리전 목록은 여러 곳이라 출시 목록과 상충"
+    fetched: "2026-11-28"
+    note: "11/28 재열람: 'qwen4-max-preview is retired' — 기존 ID는 qwen4-max로 자동 라우팅, 표준 요금, 미리보기 할인 종료. 기본 reasoning_effort high·thinking_budget 131072 그대로. 11/21 열람: qwen4-max 'Latest Model', 1M 컨텍스트, 최대 출력 131072(사고 262144), 텍스트·이미지·영상 입력, 기본 thinking·preserve_thinking true, reasoning_effort high 기본(low/high/xhigh), thinking_budget 기본 131072, OpenAI Chat·Responses·Anthropic 호환 지원. 출시일 항목은 비어 있음; 리전 목록은 여러 곳이라 출시 목록과 상충"
   - url: https://help.aliyun.com/en/model-studio/newly-released-models
     covers: [qwen3.8-lineup-and-thinking]
-    fetched: "2026-11-21"
-    note: "11/21 열람(앞 100000자): qwen4-max 2026-11-16 (배포 범위 중국 본토 표기), qwen4-max-preview 2026-11-11 (Token Plan 전용 미리보기), qwen3.8-max 2026-08-02, qwen3.8-max-0902 2026-09-02. 은퇴 날짜 항목 없음. 나머지 뒷부분(약 151000자)은 미열람"
+    fetched: "2026-11-28"
+    note: "11/28 열람(앞부분만): 2026-11-11 qwen4-max-preview 항목에 'retired on November 25, 2026' 추가. 11/21 이후 신규 항목은 decision-model(11/25, 구조화 결정 모델), qwen-audio-3.1-live·captioner(11/23, 음성), Xing/Xing4.1-Preview(11/23, Xingchen 제공 텍스트 LLM — Qwen 아님)로 모두 이 가이드북 범위 밖. 그 직전 11/19 kimi-k3.1-pro-prime은 Kimi 공식 목록에 없어 미반영. 11/21 열람(앞 100000자): qwen4-max 2026-11-16 (배포 범위 중국 본토 표기), qwen4-max-preview 2026-11-11 (Token Plan 전용 미리보기), qwen3.8-max 2026-08-02, qwen3.8-max-0902 2026-09-02. 은퇴 날짜 항목 없음. 나머지 뒷부분(약 151000자)은 미열람"
   - url: https://www.alibabacloud.com/en/notice/model_studio_update_notice_for_qwen38max_models_863?_p_lc=1
     covers: [qwen3.8-lineup-and-thinking]
     fetched: "2026-11-21"

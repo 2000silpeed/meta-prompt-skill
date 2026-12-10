@@ -15,8 +15,8 @@ sources:
     note: "Images API, 마스크·markup, 투명 출력, SVG/GIF 한도, 사용자 지정 크기. Codex 내장 도구의 스키마와는 별개. 입력 이미지 최대 개수는 확인하지 못함"
   - url: https://developers.openai.com/api/docs/changelog
     covers: [runtime-routing]
-    fetched: "2026-11-28"
-    note: "11/28 원문 확인(앞 약 46%): 최신 11/24 chat-latest 스냅샷 갱신·헬스케어 모델 구성(gpt-6.2-astra-healthcare 등), 11/19 gpt-live-1.1 — 가이드북 범위의 신규 모델 없음. 11/04 이후 이미지 모델 항목 없음. 11/21 재확인: 11/04 gpt-image-2.6-sunburst / gpt-image-2.6-flare 출시, 2.5·2.6 markup 편집 추가. 11/05~11/19 항목 중 이미지 모델 변경 없음(11/16 CSAM 분류기 omni-moderation-csam-latest는 이 가이드 범위 밖)"
+    fetched: "2026-12-10"
+    note: "12/10 전체(서브에이전트 WebFetch 요약, 원문 직접 대조 아님): 11/24 이후 12/02 Go SDK 4.0, 12/03 Health alerts, 12/04 Admin API 조직 설정, 12/06 Java SDK 5.0 — 신규 모델 없음. 11/28 원문 확인(앞 약 46%): 최신 11/24 chat-latest 스냅샷 갱신·헬스케어 모델 구성(gpt-6.2-astra-healthcare 등), 11/19 gpt-live-1.1 — 가이드북 범위의 신규 모델 없음. 11/04 이후 이미지 모델 항목 없음. 11/21 재확인: 11/04 gpt-image-2.6-sunburst / gpt-image-2.6-flare 출시, 2.5·2.6 markup 편집 추가. 11/05~11/19 항목 중 이미지 모델 변경 없음(11/16 CSAM 분류기 omni-moderation-csam-latest는 이 가이드 범위 밖)"
   - url: https://developers.openai.com/api/docs/guides/tools-image-generation
     covers: [runtime-routing]
     fetched: "2026-10-27"

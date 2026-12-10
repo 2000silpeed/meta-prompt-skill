@@ -30,3 +30,7 @@ sources:
     covers: [prompt-composition]
     fetched: "2026-11-21"
     note: "재확인: 5.0 Pro 발표 페이지의 편집 방식(점·올가미·상자 선택, 스케치, 색 HEX, 이미지 번호 참조, 레이어 분리)과 기존 카드 규칙이 일치함을 확인. 5.5 관련 Pro 후속 언급은 없음."
+  - url: https://seed.bytedance.com/en/
+    covers: [prompt-composition]
+    fetched: "2026-12-10"
+    note: "12/10 앞 100k자(전체 235k자, 서브에이전트 WebFetch 요약): 최신 게시물 2026-11-30 Seed Audio 1.5(오디오, 범위 밖), Seedream 최신은 2026-11-09 5.5 — 5.5 Pro 등 신규 Seedream 모델 없음. /en/blog 목록 페이지는 제목만 반환돼 확인 못함. ModelArk 문서(1330310, 12/08 갱신) 내비게이션에도 Dola-Seedream-5.5·5.0 pro/flash 튜토리얼 링크만 있고 5.5 Pro 없음. Higgsfield 카탈로그의 Seedream 5.5 4K는 플랫폼 옵션이라 이 가이드북 카드에는 넣지 않음"

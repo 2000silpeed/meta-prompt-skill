@@ -1,11 +1,12 @@
 id: qwen3.8-lineup-and-thinking
 model: alibaba-qwen
 topic: "Qwen3.8 모델 선택과 hybrid thinking 파라미터"
-verification: partial   # 2026-09-03 Model Studio / QwenCloud 공식 문서 대조; 2026-11-21 qwen4-max 항목 추가; 2026-11-28 qwen4-max-preview 은퇴(11/25) 반영 (3.8 규칙은 기존 검증일 유지)
-last_verified: "2026-11-21"
+verification: partial   # 2026-09-03 Model Studio / QwenCloud 공식 문서 대조; 2026-11-21 qwen4-max 항목 추가; 2026-11-28 qwen4-max-preview 은퇴(11/25) 반영; 2026-12-10 qwen4-35b-a3b(12/04 오픈소스) 항목 추가 — 출시 목록 원문만 확인 (3.8 규칙은 기존 검증일 유지)
+last_verified: "2026-12-10"
 rules:
   - "2026-11-16 출시된 qwen4-max(Model Studio 'Latest Model', 텍스트·이미지·영상 입력)가 현행 플래그십이다. 1M 컨텍스트, 최대 출력 131072(사고 모드 262144), 사고 포함 최대 CoT 262144. 기본값은 enable_thinking=true, preserve_thinking=true, reasoning_effort=high, thinking_budget=131072다. reasoning_effort는 low / high / xhigh를 받는다(minimal→low, medium→high, max→xhigh). 두 깊이 옵션을 함께 보내면 오류라는 규칙은 공식 문서에서 qwen3.8-max와 qwen4-max-preview에만 명시돼 있어, qwen4-max의 동시 지정 여부는 확인 불가다."
-  - "qwen4-max-preview(Token Plan 전용 미리보기 ID)는 2026-11-25 은퇴했다. 기존 ID 호출은 qwen4-max로 자동 라우팅되고 qwen4-max 표준 요금이 붙으며 미리보기 할인은 없어졌다. 새 프롬프트·설정에는 qwen4-max를 쓰고, 사용자가 preview ID를 지정해도 실제로는 qwen4-max가 응답한다고 알린다. Qwen4 오픈웨이트 소형 모델은 공개 예정이라고만 공지돼 날짜와 웨이트가 확인되지 않으므로 자체 호스팅을 권하지 않는다."
+  - "qwen4-max-preview(Token Plan 전용 미리보기 ID)는 2026-11-25 은퇴했다. 기존 ID 호출은 qwen4-max로 자동 라우팅되고 qwen4-max 표준 요금이 붙으며 미리보기 할인은 없어졌다. 새 프롬프트·설정에는 qwen4-max를 쓰고, 사용자가 preview ID를 지정해도 실제로는 qwen4-max가 응답한다고 알린다. "
+  - "qwen4-35b-a3b(Qwen4-35B-A3B)는 2026-12-04 Model Studio 신규 목록(중국 본토·International 배포)에 등재된 Qwen4 플래그십 계열의 오픈소스 버전이다. 희소 MoE로 전체 35B·스텝당 활성 약 3B, 1M 컨텍스트이며, 목록 분류는 텍스트 생성·시각 이해·deep thinking이다. thinking 파라미터 값·기본값·가격·웨이트 배포처는 확인하지 못했으므로 qwen4-max의 reasoning_effort 규칙을 그대로 옮기지 말고 실행 경로의 모델 페이지에서 확인한다. 저비용·자체 호스팅 후보로만 안내하고, 품질을 qwen4-max와 같다고 가정하지 않는다."
   - "이전 세대 상용 라인업은 qwen3.8-max(1M 컨텍스트, 텍스트·이미지·영상 입력)와 qwen3.8-flash(저비용·저지연)다. qwen3.8-max 엔드포인트는 2026-09-05부터 스냅샷 qwen3.8-max-0902로 자동 전환됐고 가격은 바뀌지 않았다(Model Studio 업데이트 공지). 버전 고정이 필요하면 qwen3.8-max-0902 또는 alias qwen3.8-max-2026-09-02를 쓴다. 자체 호스팅은 오픈웨이트 qwen3.8-27b(hybrid), qwen3.8-2.4t-a95b(thinking 전용)를 쓴다."
   - "qwen4-max의 배포 범위는 출시 목록에서 중국 본토로, 모델 상세 페이지에서는 여러 리전으로 나와 상충한다. 리전 가용성은 콘솔에서 확인한다."
   - "상용 Qwen3.8은 hybrid thinking이며 thinking이 기본 활성이다. 끄려면 요청마다 enable_thinking=false를 준다(OpenAI SDK에서는 extra_body로 전달)."
@@ -19,7 +20,7 @@ template: |
   {프롬프트 본문 — 목표 / 맥락 / 제약 / 출력 형식}
 
   # API 권고
-  model: {qwen4-max | qwen3.8-max | qwen3.8-flash}
+  model: {qwen4-max | qwen4-35b-a3b | qwen3.8-max | qwen3.8-flash}
   enable_thinking: {true(기본) | false}
   # qwen4-max
   reasoning_effort: {low | high(기본) | xhigh}

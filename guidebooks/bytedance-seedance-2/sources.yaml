@@ -20,6 +20,10 @@ sources:
     covers: [at-reference-system]
     fetched: "2026-11-21"
     note: "BytePlus 제품 페이지: 'Dreamina-seedance-2.5 API Now Fully Available to Clients' 제목만 열람 — 날짜·모델 ID 본문 없음(확인 불가)"
+  - url: https://docs.byteplus.com/en/docs/ModelArk/1330310
+    covers: [at-reference-system]
+    fetched: "2026-12-10"
+    note: "12/10 ModelArk 문서(docs.byteplus.com/en/docs/ModelArk/1330310, 12/08 갱신 표기) 내비게이션에 Dreamina-Seedance-2.5·2.0 시리즈 링크만 있고 2.6·3.0 없음, 모델 ID 표 본문은 못 읽음(서브에이전트 WebFetch 요약, 원문 직접 대조 아님). seed.bytedance.com 최신 Seedance 항목은 2026-07-30 2.5. 'Seedance 3.0 12월 말 출시' 보도(TechNode 12/01)는 제3자 보도라 반영하지 않음 — 공식 신모델 공지 확인 못함."
   - url: https://ai.byteplus.com/ark/region:ap-southeast-1/docs/seedance-2-5-prompt-guide
     covers: [at-reference-system, prompt-structure-timing, capability-patterns]
     fetched: "2026-11-21"

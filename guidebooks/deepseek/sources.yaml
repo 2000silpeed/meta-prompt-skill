@@ -10,8 +10,8 @@ sources:
     note: "V4 라인업 발표 — 레거시 모델 ID 은퇴 일정"
   - url: https://api-docs.deepseek.com/updates/
     covers: [v4-thinking-and-params, agentic-and-output]
-    fetched: "2026-11-28"
-    note: "11/28 원문 전체 확인: 최신 2026-11-13 앱 API, 10/17 검색 API·V4.1-Flash-1017 — 이후 항목 없음. 11/21 재열람: 2026-10-17 V4.1-Flash-1017 업데이트(ID 유지), 2026-11-13 앱 API 릴리스(웹 검색·URL 읽기·파일 입력·safety check). 이후 은퇴·라우팅 공지 없음. 2026-10-14 이전 항목은 이번 범위 밖"
+    fetched: "2026-12-10"
+    note: "12/10 전체(서브에이전트 WebFetch 요약, 원문 직접 대조 아님): 최신 항목 여전히 2026-11-13, 새 news 링크 없음 — 신규 모델 없음. 11/28 원문 전체 확인: 최신 2026-11-13 앱 API, 10/17 검색 API·V4.1-Flash-1017 — 이후 항목 없음. 11/21 재열람: 2026-10-17 V4.1-Flash-1017 업데이트(ID 유지), 2026-11-13 앱 API 릴리스(웹 검색·URL 읽기·파일 입력·safety check). 이후 은퇴·라우팅 공지 없음. 2026-10-14 이전 항목은 이번 범위 밖"
   - url: https://api-docs.deepseek.com/news/news260910/
     covers: [v4-thinking-and-params]
     fetched: "2026-11-21"

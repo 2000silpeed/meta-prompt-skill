@@ -4,14 +4,18 @@ sources:
     covers: [glm-5.3-availability, agentic-engineering, thinking-and-tools]
     fetched: "2026-11-21"
     note: "11/21 재확인: GLM-5.3 1M·128K, thinking.type=enabled만 허용, reasoning_effort 기본 max, 구독 이력자 Chat Completion 제한 유지. 신규 모델·은퇴 없음. 다른 카드 검증일은 갱신하지 않음"
+  - url: https://docs.z.ai/guides/llm/glm-5.4
+    covers: [glm-5.3-availability, thinking-and-tools]
+    fetched: "2026-12-10"
+    note: "12/10 원문(md) 확인: 모델 코드 glm-5.4, 최신 플래그십·첫 Loop Transformer, 입력 영상/이미지/텍스트/파일·출력 텍스트, 1M·128K, 텍스트 파라미터는 GLM-5.3과 같음, 권장 temperature 1·top_p 0.95·reasoning_effort max, thinking.type enabled만, clear_thinking false 권장, stream·tool_stream 권장, Coding Plan 전원 제공(주간 쿼터 1.5배), marathon thinking 한계 명시. 출시일·라이선스 표기 없음"
   - url: https://docs.z.ai/guides/overview/pricing
     covers: [glm-5.3-availability]
-    fetched: "2026-11-21"
-    note: "11/21 재확인: GLM-5.3-FlashX $0.37/$1.25, GLM-5.3-FlashX-Legal 동일 가격 등재. 페이지에 FlashX 출시일·모델 ID 없음. GLM-5.2·5.1 등 기존 모델 표기 그대로"
+    fetched: "2026-12-10"
+    note: "12/10: Latest Models 표 맨 위 GLM-5.4 $1.4 / 캐시 $0.26 / 캐시 저장 Limited-time Free / 출력 $4.4(GLM-5.3과 같음). 11/21 재확인: GLM-5.3-FlashX $0.37/$1.25, GLM-5.3-FlashX-Legal 동일 가격 등재. 페이지에 FlashX 출시일·모델 ID 없음. GLM-5.2·5.1 등 기존 모델 표기 그대로"
   - url: https://docs.z.ai/release-notes/new-released
     covers: [glm-5.3-availability]
-    fetched: "2026-11-28"
-    note: "11/28 원문 전체 확인: 최신 2026-08-26 GLM-5.3-Flash, 이후 항목 없음(페이지 갱신이 멈췄을 수 있음). GLM-5.3-Flash 2026-08-26, GLM-5.3 2026-08-18 릴리스 노트 확인. FlashX·Legal 항목 없음 (FlashX 출시일 확인 불가)"
+    fetched: "2026-12-10"
+    note: "12/10 원문(md) 확인: 최신 항목은 여전히 2026-08-26 GLM-5.3-Flash이며 GLM-5.4 항목 없음 — 공식 출시일 확인 불가. 11/28 원문 전체 확인: 최신 2026-08-26 GLM-5.3-Flash, 이후 항목 없음(페이지 갱신이 멈췄을 수 있음). GLM-5.3-Flash 2026-08-26, GLM-5.3 2026-08-18 릴리스 노트 확인. FlashX·Legal 항목 없음 (FlashX 출시일 확인 불가)"
   - url: https://docs.z.ai/guides/vlm/glm-5.3-flash
     covers: [glm-5.3-availability, thinking-and-tools]
     fetched: "2026-11-21"

@@ -213,3 +213,28 @@ Recraft V4.1 등)은 등록하지 않았다. 생성 품질 A/B와 신모델 대�
 
 검증 범위: 위 두 항목과 관련 카드만 고쳤고 `last_verified`는 유지했다. registry 주석에 11/28 확인 결과를 적었다. 범위 밖 신모델
 (gpt-live-1.1, Genie 4, qwen-audio-3.1-live, decision-model, Model Studio의 Xing4.1-Preview 등)은 등록하지 않았다. 생성 품질 A/B와 `/meta-prompt eval`은 실행하지 않았다.
+
+## 2026-12-10 모델 갱신
+
+등록된 16개 가이드북 전체에서 11/28 이후 신모델을 공식 문서로 확인했다. 제공사별 읽기 전용 서브에이전트 6개가 조사했고,
+카드·registry를 바꾼 항목의 공식 근거는 메인 세션에서 원문(md·HTML·구조화 데이터)을 직접 받아 다시 확인했다. Higgsfield 카탈로그 값은 연결 MCP list 응답 그대로이고, "변경 없음" 판정은 서브에이전트 요약 기준이다.
+
+- **GLM-5.4**(`glm-5.4`): 공식 모델 페이지·가격표 원문 기준 최신 플래그십(첫 Loop Transformer, 1M·128K, 입력 $1.4·출력 $4.4로 5.3과 같음,
+  Coding Plan 전원 제공). 권장 설정(temperature 1, top_p 0.95, reasoning_effort max, thinking enabled만)과 marathon thinking 한계를 카드에 넣고 기본 변형을 glm-5.4로 바꿨다.
+  Z.ai 릴리스 노트에는 아직 항목이 없어 공식 출시일은 확인 못했다(Higgsfield 12/02, Model Studio 12/04). 오픈웨이트 여부도 확인 못함.
+- **FLUX 3.1 Image**(`POST /v1/flux-3.1-image`, 12/03 GA): mode·크기·참조 10장(mask 시 9)·mask·`bounding_boxes` 필드(0~1, `[y_min,x_min,y_max,x_max]`)·grounding off/auto/force를
+  FLUX 3 Image와 구분해 편집·런타임 카드에 추가. 마스크 색 규칙(흰색 변경·검은색 고정·회색 혼합)은 편집 가이드 원문으로 확인했고, API 레퍼런스는 열지 않았다. 작성 카드(prompt-composition)에는 3.1 전용 지침을 넣지 않았다.
+- **Nano Banana 3**(`gemini-nano-banana-3`, 12/08 GA, 유료 전용): 1K~8K, 투명·레이어 분해·객체 분할·업샘플링·레이어 SVG·하드 마스크 편집, 참조 표(오브젝트 10·캐릭터 4).
+  공식 가이드가 새 프로젝트에 3을 쓰라고 안내해 기본 변형을 3으로 바꾸고, 무료 경로·기존 작업은 2.1(종료 공지 없음)로 안내했다.
+- **Qwen4-35B-A3B**(`qwen4-35b-a3b`, 12/04 오픈소스): 출시 목록 원문만 확인(35B/활성 약 3B, 1M). thinking 설정·가격·웨이트 배포처는 미확인이라 qwen4-max 규칙을 옮기지 말라고 적었다.
+- **Gemini 4 Argon 은퇴**(12/01 공지): 12/15부터 `gemini-4-carbon`으로 자동 라우팅·Carbon 요금. 런타임 카드·index 기본 안내에 반영하고 Carbon 도입가 종료(11/30)를 표기했다.
+- **Higgsfield**: changelog 구조화 데이터로 MAGI-2(11/24) 위 10개 항목 확인, 카탈로그 list를 11/28 저장본과 기계 대조. FLUX 3.1 Image·Nano Banana 3·Happy Wan/Prime(영상, 2~45초; Model Studio happywan과 같은 모델이라는 것은 추정)을
+  라우팅 카드에 추가하고 Seedream 5.5 4K를 반영했다. cameo·Property Studio Lite는 도구로 기록만 했다.
+- **변경 없음**(서브에이전트 WebFetch 요약 기준 — 원문 직접 대조 아님): GPT·GPT Image(changelog 12/06까지 SDK·관리 기능만), Codex(CLI 0.175.0까지, 12/02 선택기에서 GPT-5.6 Sol·Terra 제거),
+  Claude(release notes 12/09까지, 11/30 Sonnet 4.5 은퇴), Grok(docs.grok.com 이동, 12월 항목 없음), DeepSeek(최신 11/13 그대로), Kimi(3종 그대로).
+- **신모델 공지 확인 못함·보류**: Ideogram(API 개요는 4.5·4.0만 표기, 뉴스 403), Seedream(5.5 Pro 미출시), Seedance(공식 신모델 없음, 3.0 출시설은 제3자 보도라 미반영, ModelArk 모델 표 미확인),
+  `kimi-k3.1-pro-prime`(여전히 Kimi 공식 목록에 없음).
+- **범위 밖**(등록 안 함): FLUX 3.1 Video, gemini-4-live·live-translate, Seed Audio 1.5, MiniMax-M4, Step 5, qwen-audio-3.1-understanding, Kling V4 이미지(Model Studio).
+
+검증 범위: 위 항목과 관련 카드만 고쳤고 registry `last_verified`는 유지했다(전체 카드를 재확인한 가이드북 없음). 수정한 카드의 `last_verified`만 12/10으로 올렸다.
+11/28의 "다음 refresh 후보"(DeepSeek safety_check, Grok xhigh 처리 등)는 이번 요청 범위가 아니라 다루지 않았다. 생성 품질 A/B와 `/meta-prompt eval`은 실행하지 않았다.

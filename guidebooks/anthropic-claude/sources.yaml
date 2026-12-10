@@ -2,8 +2,8 @@ model: anthropic-claude
 sources:
   - url: https://platform.claude.com/docs/en/models/overview
     covers: [opus-5-5-runtime, fable-5-runtime]
-    fetched: "2026-11-21"
-    note: "최신 Claude 모델 라인업·권장 용도·모델 ID·컨텍스트/출력 한도. 11/21 재확인: 최신 4종(Fable 5.2 11/09 이후) 외 신규 모델 없음, 기존 Mythos 5.2 제한 접근 항목 그대로. 11/16 재확인: Fable 5.2 이후 신규 모델 없음, 현행 4종(Fable 5.2·Opus 5.5·Sonnet 5.5·Haiku 5.5)의 ID·기본 effort·한도가 카드와 일치. 카드 본문 전체 재검증은 아님"
+    fetched: "2026-12-10"
+    note: "12/10 전체(서브에이전트 WebFetch 요약, 원문 직접 대조 아님): 최신 4종 Fable 5.2·Opus 5.5·Sonnet 5.5·Haiku 5.5 그대로, Sonnet 4.5 retired(Bedrock 제외), Opus 4.5 은퇴 예정 2027-01-22 — 신규 모델 없음. 최신 Claude 모델 라인업·권장 용도·모델 ID·컨텍스트/출력 한도. 11/21 재확인: 최신 4종(Fable 5.2 11/09 이후) 외 신규 모델 없음, 기존 Mythos 5.2 제한 접근 항목 그대로. 11/16 재확인: Fable 5.2 이후 신규 모델 없음, 현행 4종(Fable 5.2·Opus 5.5·Sonnet 5.5·Haiku 5.5)의 ID·기본 effort·한도가 카드와 일치. 카드 본문 전체 재검증은 아님"
   - url: https://platform.claude.com/docs/en/models/fable-5-2/overview
     covers: [fable-5-runtime]
     fetched: "2026-11-09"
@@ -72,5 +72,5 @@ sources:
     covers: [xml-structure]
   - url: https://platform.claude.com/docs/en/release-notes/overview
     covers: [opus-5-5-runtime, sonnet-haiku-5-5-runtime, fable-5-runtime]
-    fetched: "2026-11-28"
-    note: "11/28 원문 확인(앞 약 26%): 최신 11/23·11/20 Enterprise Analytics API 수정, 11/17 Linked billing 베타, 11/09 Fable 5.2·Mythos 5.2 출시. 11/23 claude-opus-4-5 deprecated(2027-01-22 은퇴)는 서브에이전트 보고 기준. 11/09 이후 신규 모델 없음"
+    fetched: "2026-12-10"
+    note: "12/10 앞 100k자(서브에이전트 WebFetch 요약, 원문 직접 대조 아님): 최신 12/09 self-hosted Managed Agents 일시정지, 12/08·12/04·12/03·12/01 기능·베타 공지, 11/30 claude-sonnet-4-5 API 은퇴(Sonnet 5.5 권장) — 신규 모델 없음. Sonnet 4.5는 이 가이드북에 없어 카드 변경 없음. 11/28 원문 확인(앞 약 26%): 최신 11/23·11/20 Enterprise Analytics API 수정, 11/17 Linked billing 베타, 11/09 Fable 5.2·Mythos 5.2 출시. 11/23 claude-opus-4-5 deprecated(2027-01-22 은퇴)는 서브에이전트 보고 기준. 11/09 이후 신규 모델 없음"

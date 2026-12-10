@@ -41,9 +41,23 @@ sources:
     note: "공식 문서 인덱스에서 FLUX 3 Image 현행 prompting 페이지와 FLUX.2/FLUX 3 API 페이지 존재 확인"
   - url: https://docs.bfl.ai/release-notes.md
     covers: [editing-and-runtime]
-    fetched: "2026-11-28"
-    applies_to: "FLUX 3 Image (2026-10-22 custom sizes·match_input), FLUX 3 Image Klein (2026-10-15)"
-    note: "11/28 원문 전체 확인: 최신 항목 2026-10-22(FLUX 3 Image 크기 옵션), 이후 항목 없음. 10/01 이후 공지 2건만 있음. 10/22 width·height·resolution match_input·4MP 참조 한도, 10/15 Klein 가중치 ID·가격·참조 10개. 변경 없는 항목은 공지에 없음으로 확인. 삭제·은퇴 공지 없음."
+    fetched: "2026-12-10"
+    applies_to: "FLUX 3.1 Image (2026-12-03), FLUX 3 Image (2026-10-22 custom sizes·match_input), FLUX 3 Image Klein (2026-10-15)"
+    note: "12/10 원문(md, 33k자 전체) 확인: 최신 2026-12-09 FLUX 3.1 Video(영상, 범위 밖), 2026-12-03 FLUX 3.1 Image GA(POST /v1/flux-3.1-image, quality/fast, 최대 4K 16.8MP, 참조 10장·mask 시 9장, bounding_boxes 1~32, grounding off/auto/force, jpeg/png, 가격은 메가픽셀 등급별·출시 할인 12/3~12/31). 그 아래 10/22 항목부터는 11/28과 같음. 11/28 원문 전체 확인: 최신 항목 2026-10-22(FLUX 3 Image 크기 옵션), 이후 항목 없음. 10/01 이후 공지 2건만 있음. 10/22 width·height·resolution match_input·4MP 참조 한도, 10/15 Klein 가중치 ID·가격·참조 10개. 변경 없는 항목은 공지에 없음으로 확인. 삭제·은퇴 공지 없음."
+  - url: https://docs.bfl.ml/flux_3_1/flux31_image_overview.md
+    covers: [editing-and-runtime]
+    fetched: "2026-12-10"
+    applies_to: "FLUX 3.1 Image"
+    note: "12/10 원문 확인: 크기(aspect_ratio 15종+auto·match_first_image, resolution 1MP~16MP·1k/2k/4k·hd~uhd, width·height 0.25~16.82MP·최소 변 177px·8:1·16 배수 제약 없음), mode quality 기본, grounding 기본 off, 참조 10장 각 20MB, bounding_boxes 1~32, output jpeg/png, safety_tolerance 0~4 기본 2. 프롬프트 작성 지침은 이 페이지에 따로 없음"
+  - url: https://docs.bfl.ml/flux_3_1/flux31_image_bounding_boxes.md
+    covers: [editing-and-runtime]
+    fetched: "2026-12-10"
+    applies_to: "FLUX 3.1 Image 바운딩 박스"
+    note: "12/10 원문 확인: id 규칙, 0~1 [y_min,x_min,y_max,x_max], prompt에서 <id>로 참조, 편집 시 from(ref_image_N/target)·src_bbox·tgt_bbox, target에 src_bbox 동시 지정 시 422, 제거는 tgt_bbox null"
+  - url: https://docs.bfl.ml/flux_3_1/flux31_image_edit.md
+    covers: [editing-and-runtime]
+    fetched: "2026-12-10"
+    note: "12/10 원문 확인: 편집 방식 표(지시문 편집·페인트 마스크·다중 참조·바운딩 박스), mask는 images[0]과 같은 화면비, 흰색 255 변경 가능·검은색 0 고정·회색 선형 혼합, 흰 여백 권장·회색은 좁게. API 레퍼런스(api-reference/utility/generate-an-image-with-flux-3-1.md)는 열지 않음"
   - url: https://docs.bfl.ml/flux_3/flux3_image_klein.md
     covers: [prompt-composition, editing-and-runtime]
     fetched: "2026-11-21"

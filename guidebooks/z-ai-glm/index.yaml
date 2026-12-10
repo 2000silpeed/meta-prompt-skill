@@ -1,5 +1,5 @@
 model: z-ai-glm
-label: "Z.ai GLM / GLM-5.3 · GLM-5.3-Flash · GLM-5.3-FlashX"
+label: "Z.ai GLM / GLM-5.4 · GLM-5.3 · GLM-5.3-Flash · GLM-5.3-FlashX"
 output_language: follow-target
 
 slots:
@@ -8,8 +8,8 @@ slots:
       ask: "이 프롬프트로 GLM이 정확히 무엇을 완성해야 하나요?"
   optional:
     - id: model_variant
-      default: "glm-5.3"
-      note: "난도 높은 장기 작업은 glm-5.3, 비용 민감한 대량 에이전트 루프·자체 호스팅은 glm-5.3-flash(MIT). FlashX(glm-5.3-flashx)는 공식 페이지에서 'now live'로 안내된 고속 API 변형이며 Coding Plan에서는 쓸 수 없고 라이선스는 확인 못함"
+      default: "glm-5.4"
+      note: "glm-5.4는 Z.ai 공식 모델 페이지의 최신 플래그십(1M·128K, Coding Plan 전원 제공, 표준 가격은 glm-5.3과 같음). 명시한 glm-5.3은 유지. 난도 높은 장기 작업은 glm-5.4(또는 명시된 glm-5.3),비용 민감한 대량 에이전트 루프·자체 호스팅은 glm-5.3-flash(MIT). FlashX(glm-5.3-flashx)는 공식 페이지에서 'now live'로 안내된 고속 API 변형이며 Coding Plan에서는 쓸 수 없고 라이선스는 확인 못함"
     - id: deployment
       default: "GLM Coding Plan의 코딩 에이전트"
       note: "Coding Plan / 표준 API — 프로토콜별 엔드포인트가 다름"

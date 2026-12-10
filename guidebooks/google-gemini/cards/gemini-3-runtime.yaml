@@ -2,9 +2,10 @@ id: gemini-3-runtime  # 기존 카드 경로·참조 호환을 위해 ID 유지
 model: google-gemini
 topic: "Gemini 4 / 3 런타임 — 모델 선택, thinking_level, long decode와 마이그레이션"
 verification: partial   # 2026-11-21 Gemini 4 Neon(gemini-4-neon) 모델 페이지와 changelog(11/18 GA) 대조 — Neon 항목만 추가. Hydrogen·Carbon·Argon 규칙은 11/16 검증 유지; Neon의 기본 thinking(high)은 changelog 문구, 가격·선택 기준은 미확인. Argon 고유 사실과 long decode SDK 최소 버전은 10/14 검증, 3.x 규칙은 제한적으로 보존
-last_verified: "2026-11-21"
+last_verified: "2026-12-10"   # 12/10 changelog 원문으로 Argon 은퇴(12/01 공지) 규칙만 추가; 다른 규칙은 위 검증일 유지
 rules:
-  - "Gemini 4는 네 모델이며 모두 stable이다. gemini-4-neon은 2026-11-18 GA로 'frontier-level intelligence'를 내세운 소프트웨어 엔지니어링·지식 작업·과학용 모델이다(공식 changelog). aistudio 모델 목록·changelog 기준으로 Neon은 Carbon과 함께 깊은 추론용으로 묶여 있고, 속도는 'Moderate'(Carbon 'Deliberate', Hydrogen 'Fast' 사이)이며, 유료 가격 $3/$15 per 1M은 Carbon 도입가($2/$10)·Hydrogen($1.50/$7.50)보다 높다. 권장 출발 모델은 여전히 gemini-4-hydrogen이다(aistudio latest-model 2026-11-21). gemini-4-hydrogen은 일상 코딩·에이전트 작업의 권장 출발점이자 Gemini 3.8 Flash 이하에서의 권장 이전 대상이다. gemini-4-carbon은 가장 강한 추론 모델로 근본 원인 디버깅·아키텍처 설계·밀도 높은 멀티모달 종합·과학 증명·보안 감사에 쓰고, 턴당 thinking 토큰과 지연이 더 크다. gemini-4-argon은 Carbon보다 토큰을 덜 쓰면서 고난도 장기 작업 대부분을 맡는 효율형이다."
+  - "gemini-4-argon은 2026-12-01 deprecated 공지됐다. 2026-12-15부터 AI Studio에서 선택할 수 없고, gemini-4-argon API 요청은 gemini-4-carbon으로 자동 라우팅되어 Carbon 요금(Standard 입력 $4.00·출력 $20.00 per 1M)이 붙는다. 두 모델은 API 스키마·rate limit이 같지만 Carbon이 복잡한 작업에서 thinking 토큰을 더 쓸 수 있으므로, 12/15 이후 Argon을 지정한 요청은 Carbon으로 보고 thinking_level·max_output_tokens·클라이언트 타임아웃을 다시 잡는다. 새 프롬프트에서 Argon을 기본으로 고르지 않는다."
+  - "Gemini 4는 네 모델이며 모두 stable이었으나 Argon은 2026-12-01 deprecated(아래 규칙)다. gemini-4-neon은 2026-11-18 GA로 'frontier-level intelligence'를 내세운 소프트웨어 엔지니어링·지식 작업·과학용 모델이다(공식 changelog). aistudio 모델 목록·changelog 기준으로 Neon은 Carbon과 함께 깊은 추론용으로 묶여 있고, 속도는 'Moderate'(Carbon 'Deliberate', Hydrogen 'Fast' 사이)이며, 유료 가격 $3/$15 per 1M은 Hydrogen($1.50/$7.50)과 종료된 Carbon 도입가($2/$10)보다 높고, 2026-11-30 도입가 종료 뒤 Carbon 표준가($4/$20)보다는 낮다. 권장 출발 모델은 여전히 gemini-4-hydrogen이다(aistudio latest-model 2026-11-21). gemini-4-hydrogen은 일상 코딩·에이전트 작업의 권장 출발점이자 Gemini 3.8 Flash 이하에서의 권장 이전 대상이다. gemini-4-carbon은 가장 강한 추론 모델로 근본 원인 디버깅·아키텍처 설계·밀도 높은 멀티모달 종합·과학 증명·보안 감사에 쓰고, 턴당 thinking 토큰과 지연이 더 크다. gemini-4-argon은 Carbon보다 토큰을 덜 쓰면서 고난도 장기 작업 대부분을 맡는 효율형이다."
   - "Gemini 4 네 모델(Neon 포함) 모두 입력·thinking·출력이 공유하는 컨텍스트는 1,048,576 토큰이고 동기 최대 출력은 65,536이다(Neon은 aistudio 모델 페이지 확인; long decode 상한 1,048,576). max_output_tokens는 thinking과 출력을 합친 상한이므로 최종 답을 담을 여유를 남긴다. Carbon·Argon의 non-streaming REST hop은 32,768에서 끊긴다."
   - "thinking_level: Hydrogen은 low / medium / high(기본) / xhigh, Neon은 low / medium / high / xhigh(기본 high, changelog 문구), Carbon과 Argon은 low / medium(기본) / high다. minimal은 Gemini 4 전체에서 오류다. 비용·지연 민감 작업은 low, 대화형 코딩·UI 프로토타이핑·응답성 중요한 툴 호출은 medium, 복잡한 코딩·에이전트 실행은 high로 둔다. 모든 단계로 eval을 돌려 품질 기준을 넘는 가장 낮은 단계를 고른다."
   - "xhigh는 Hydrogen과 Neon에서만 지원되며(Carbon·Argon 제외) high로 부족한 어려운 다단계 코딩·에이전트 문제에만 쓴다. 추출 같은 단순 프롬프트에서는 과잉 사고로 max_output_tokens를 소진할 수 있다."
@@ -24,7 +25,7 @@ template: |
   {프롬프트 본문 — 짧고 직접적으로}
 
   # API 권고
-  model: {gemini-4-hydrogen(일상 코딩·에이전트) | gemini-4-carbon(최난도 추론) | gemini-4-argon(효율형 장기 작업) | gemini-4-neon(고난도 소프트웨어·지식·과학 작업)}
+  model: {gemini-4-hydrogen(일상 코딩·에이전트) | gemini-4-carbon(최난도 추론) | gemini-4-argon(12/15부터 Carbon으로 라우팅 — 새로 고르지 않음) | gemini-4-neon(고난도 소프트웨어·지식·과학 작업)}
   thinking_level: {Hydrogen·Neon: low | medium | high(기본) | xhigh; Carbon·Argon: low | medium(기본) | high}
   max_output_tokens: {일반 작업은 기본 65536; 장문 코딩·증명은 background와 함께 131072 이상 검토}
   background: {65K 초과 long decode가 필요할 때만 true}

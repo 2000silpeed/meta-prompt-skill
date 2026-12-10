@@ -30,8 +30,8 @@ sources:
     note: "v1-to-v2 route and request-field differences; current API overview."
   - url: https://developer.ideogram.ai/ideogram-api/api-overview
     covers: [editing-runtime]
-    fetched: "2026-11-21"
-    note: "재확인: 이 페이지에는 changelog 항목이 없다(11-21 기준). 4.6 레퍼런스 페이지는 이 개요에 나오지 않음. 10/27 이후 변경 확인 불가. 현재 경로 목록은 ideogram-4-5(generate·precise-edit·remix), ideogram-4(generate·remix·describe), ideogram-3, ideogram-1, auto(upscale). v1은 계속 동작한다는 안내. 생명주기 페이지 URL은 시도했으나 404였다(확인 불가)."
+    fetched: "2026-12-10"
+    note: "12/10(서브에이전트 WebFetch 요약, 원문 직접 대조 아님): 개요에 4.5·4.0 엔드포인트(/v2/image/generate/ideogram-4-5, ideogram-4)만 있고 4.6은 여기 없음(11/21 기록과 같음, 4.6 레퍼런스는 별도 페이지). 레거시 generate enum은 V_1~V_2A_TURBO·AUTO. 신규 버전 없음. 재확인: 이 페이지에는 changelog 항목이 없다(11-21 기준). 4.6 레퍼런스 페이지는 이 개요에 나오지 않음. 10/27 이후 변경 확인 불가. 현재 경로 목록은 ideogram-4-5(generate·precise-edit·remix), ideogram-4(generate·remix·describe), ideogram-3, ideogram-1, auto(upscale). v1은 계속 동작한다는 안내. 생명주기 페이지 URL은 시도했으나 404였다(확인 불가)."
   - url: https://developer.ideogram.ai/api-reference/images/generate/ideogram-4-5
     covers: [prompting, editing-runtime]
     fetched: "2026-11-21"
@@ -62,8 +62,8 @@ sources:
     note: "문서 인덱스에 changelog·release notes·model lifecycle 항목이 없었다. v2·v1 llms.txt 링크와 MCP 서버 URL만 확인."
   - url: https://ideogram.ai/news
     covers: [editing-runtime]
-    fetched: "확인 불가 (2026-11-21, HTTP 403)"
-    note: "공식 뉴스 페이지가 403으로 열리지 않아 4.6 출시 공지를 확인하지 못했다. 4.6 출시일은 확인 불가."
+    fetched: "확인 불가 (2026-12-10, HTTP 403)"
+    note: "12/10에도 HTTP 403(서브에이전트 시도). 공식 뉴스 페이지가 403으로 열리지 않아 4.6 출시 공지를 확인하지 못했다. 4.6 출시일은 확인 불가."
   - url: https://developer.ideogram.ai/api-reference/images/generate/ideogram-4-5
     covers: [prompting, editing-runtime]
     fetched: "2026-11-21"

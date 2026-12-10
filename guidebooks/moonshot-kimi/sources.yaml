@@ -6,8 +6,8 @@ sources:
     note: "공식 quickstart: API key 취급, K3.1 Pro/Highspeed 모델 ID, 1M 컨텍스트, API 프로토콜, 기본 호출 (11/21 미재열람)"
   - url: https://platform.kimi.ai/docs/models
     covers: [k3-runtime]
-    fetched: "2026-11-21"
-    note: "11/21 재열람: 활성 모델은 kimi-k3.1-pro(최신, 1M), kimi-k3.1-pro-highspeed, kimi-k3(1M, 'open-source'로 표기). 더 새로운 모델 없음. K3.1 웨이트 공개일은 표에 없음. kimi-k2.7-code·-highspeed·kimi-k2.6은 신규 사용자 deprecated, 2026년 12월 말 은퇴 예정(11/01 이전 등록자 유지); kimi-k2.5·moonshot-v1 계열·kimi-k2 계열 등은 deprecated"
+    fetched: "2026-12-10"
+    note: "12/10 전체(서브에이전트 WebFetch 요약, 원문 직접 대조 아님): 활성 모델 kimi-k3.1-pro·kimi-k3.1-pro-highspeed·kimi-k3 그대로, kimi-k3.1-pro-prime은 여전히 공식 목록·K3.1 quickstart에 없음(Model Studio 11/19 등재뿐이라 계속 보류). K2.x는 'Deprecation expected in late December 2026' — 신규 모델 없음. 11/21 재열람: 활성 모델은 kimi-k3.1-pro(최신, 1M), kimi-k3.1-pro-highspeed, kimi-k3(1M, 'open-source'로 표기). 더 새로운 모델 없음. K3.1 웨이트 공개일은 표에 없음. kimi-k2.7-code·-highspeed·kimi-k2.6은 신규 사용자 deprecated, 2026년 12월 말 은퇴 예정(11/01 이전 등록자 유지); kimi-k2.5·moonshot-v1 계열·kimi-k2 계열 등은 deprecated"
   - url: https://platform.kimi.ai/docs/guide/kimi-k3-1-pro-quickstart
     covers: [k3-runtime, long-horizon-agent]
     fetched: "2026-11-21"

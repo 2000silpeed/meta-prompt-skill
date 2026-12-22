@@ -6,6 +6,10 @@ sources:
     covers: [gpt-6]
     fetched: "2026-12-22"
     note: "한도·effort 값(기본값 미기재)·가격·엔드포인트·툴"
+  - url: https://developers.openai.com/api/docs/guides/reasoning
+    covers: [gpt-6]
+    fetched: "2026-12-22"
+    note: "앞 약 40K자 원문: effort 생략 시 medium, 6.3 Astra로 시작 권장, Chat Completions의 max→xhigh, 6.2 Astra·Sol의 none 거부. 6.2의 기본값은 이 범위에 없음"
   - url: https://developers.openai.com/api/docs/guides/persistent-reasoning
     covers: [gpt-6]
     fetched: "2026-12-22"

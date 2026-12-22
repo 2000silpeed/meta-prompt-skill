@@ -3,8 +3,9 @@ model: ideogram
 topic: "참조·편집 경로·버전별 API 범위"
 verification: partial
 last_verified: "2026-11-21"
-note: "공식 API 문서만 확인. 11-21: Ideogram 4.6 generate·precise-edit 레퍼런스를 추가 확인(4.5와 차이 규칙 포함), 4.5 레퍼런스 재대조. 현재 세션 연결·계정 권한·실행 결과·이미지 품질은 확인하지 않음. 4.6 출시일과 changelog는 공식 자료에서 찾지 못해 확인 불가."
+note: "공식 API 문서만 확인. 11-21: Ideogram 4.6 generate·precise-edit 레퍼런스를 추가 확인(4.5와 차이 규칙 포함), 4.5 레퍼런스 재대조. 현재 세션 연결·계정 권한·실행 결과·이미지 품질은 확인하지 않음. 4.6 출시일과 changelog는 공식 자료에서 찾지 못해 확인 불가. 12-22: v2 모델 목록(models.md)이 4.6을 '가장 새로운 Ideogram 모델'로 표기함을 확인, 4.6보다 새 Ideogram 모델 없음. changelog 페이지는 404, 뉴스·/api는 403."
 rules:
+  - "2026-12-22 v2 모델 목록 기준 Ideogram 4.6(ideogram-4-6)은 '최대 4K 생성·편집이 가능한 가장 새로운 Ideogram 모델'이다. 4.6 generate는 images 최대 5장(각 25MB), quality very_low/low/medium(기본)/high, background auto/transparent/opaque, size auto·auto_2k·auto_4k·source·WIDTHxHEIGHT(양 변 32의 배수)를 받고, precise-edit는 image(최대 50MB) + reference_images 최대 4장 + mask + context_window(none/auto/좌표)를 받아 원본 크기로 출력한다. remix(/v2/image/remix/ideogram-4-6)와 레이어 분리 4.6 Layerize(/v2/design/layerize/ideogram-4-6)도 있다. 가격(2026-11-15 기준)은 2K까지 very_low $0.008, low $0.03, medium $0.06, high $0.10. 출시일은 여전히 공식 자료에 없다."
   - "제품의 버전 이름과 API 경로 식별자를 구별한다: Ideogram 4.0은 v2 경로의 ideogram-4, Ideogram 4.5는 ideogram-4-5다. API 세대 또한 경로에 표시한다. v1 예시의 ideogram-v4와 text_prompt를 v2의 ideogram-4와 prompt에 혼용하지 않으며, 경로 식별자를 임의의 model 요청 필드로 만들지 않는다."
   - "4.5 공식 API는 generate 경로에 source images를 넣어 편집 지시를 처리하고, 별도 precise-edit 경로도 제공한다. precise-edit는 이미지·선택 mask·참조 이미지를 받는다. 실제 제약과 보존 범위는 각 API 사양을 따른다."
   - "4.5 API에서 generate는 최대 5개 images를 받고 첫 이미지가 편집 대상, 나머지가 참조다. mask 사용 시 별도 개수·크기 조건이 있으므로 정확한 제한은 현재 endpoint 문서를 확인한다. 4.5 제품의 Precise Edit와 generate-with-images를 같은 경로라고 부르지 않는다."
@@ -25,6 +26,6 @@ template: |
   설정: {선택 endpoint에서 지원하는 필드만; 프롬프트 본문과 분리}
 pitfalls:
   - "Ideogram 4.0, Ideogram 4.5, Ideogram 4.6, ideogram-4, ideogram-4-5, ideogram-4-6, ideogram-v4를 동의어처럼 쓰는 것"
-  - "4.6을 4.5 파라미터 목록(quality very_low/high, precise-edit 출력 상한 4,194,304px)으로 옮기거나, 출시일이 확인되지 않은 4.6을 최신 버전으로 단정하는 것"
+  - "4.6을 4.5 파라미터 목록(quality very_low/high, precise-edit 출력 상한 4,194,304px)으로 옮기는 것, 또는 확인되지 않은 4.6 출시일을 지어내는 것"
   - "공식 API 기능이 현재 계정이나 세션에서 사용 가능하다고 말하는 것"
   - "4.5 precise-edit의 보존 설명을 전 버전의 보장으로 확대하는 것"

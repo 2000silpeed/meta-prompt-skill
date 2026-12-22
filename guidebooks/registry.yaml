@@ -27,7 +27,7 @@ models:
     provider: Anthropic
     aliases: [opus-5.6, opus5.6, opus-5-6, claude-opus-5-6, claude-opus-5.6, sonnet-5.6, sonnet5.6, sonnet-5-6, claude-sonnet-5-6, claude-sonnet-5.6, sonnet-5.5, sonnet5.5, sonnet-5-5, claude-sonnet-5-5, claude-sonnet-5.5, haiku-5.5, haiku5.5, haiku-5-5, claude-haiku-5-5, claude-haiku-5.5, opus-5.5, opus5.5, opus-5-5, claude-opus-5-5, claude-opus-5.5, claude, opus, opus-5, sonnet, haiku, fable, claude-fable, fable-5.2, fable5.2, fable-5-2, claude-fable-5-2, claude-fable-5.2, fable-5, fable5, fable-5.1, fable5.1, claude-fable-5-1, mythos, mythos-5.2, mythos-5-2, claude-mythos-5-2, mythos-5-1, 페이블, 미토스, anthropic]
     last_verified: "2026-10-12"
-    verification: partial   # 12/22 Opus 5.6·Sonnet 5.6(12/21) overview·whats-new·prompting 가이드 원문, migration guide 일부 대조, 권장 출발 모델 Opus 5.6으로 변경; 12/10 release notes(최신 12/09)·models overview 재확인(요약): 신모델 없음, 11/30 Sonnet 4.5 은퇴(가이드북 범위 밖); 11/28 release notes(최신 11/23)·models overview 재확인: 신모델 없음; 11/09 Fable 5.2 런타임·증상 처방 카드 검증; 5.5 카드는 10/12, 공통 카드는 이전 검증 유지
+    verification: partial   # 12/22 Claude 헌법 원문 전체로 constitution-alignment 카드 신설; Opus 5.6·Sonnet 5.6(12/21) overview·whats-new·prompting·migration guide 원문 대조, 권장 출발 모델 Opus 5.6으로 변경; 12/10 release notes(최신 12/09)·models overview 재확인(요약): 신모델 없음, 11/30 Sonnet 4.5 은퇴(가이드북 범위 밖); 11/28 release notes(최신 11/23)·models overview 재확인: 신모델 없음; 11/09 Fable 5.2 런타임·증상 처방 카드 검증; 5.5 카드는 10/12, 공통 카드는 이전 검증 유지
 
   - id: z-ai-glm
     label: "Z.ai GLM (GLM-5.4 / GLM-5.3 / GLM-5.3-Flash / GLM-5.3-FlashX — agentic coding)"

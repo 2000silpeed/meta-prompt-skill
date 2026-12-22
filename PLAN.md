@@ -263,3 +263,21 @@ Qwen(12/10 Ling-3.2-Air 등 파트너 모델만, Qwen 신모델 없음), GPT Ima
 확인 못함: Ideogram 뉴스(403), BytePlus Seedance 2.6 본문(렌더링 안 됨), Claude 5.6 migration guide 후반부(요약만),
 GPT-6.3 Astra의 API 기본 effort(문서 미기재), Codex best-practices(404). last_verified 날짜는 바꾸지 않았고, 생성 A/B와
 `/meta-prompt eval`은 실행하지 않았다.
+
+### 2026-12-22 후속 확인과 Claude 헌법 반영
+
+- **Claude 헌법**: 사용자 요청으로 anthropic.com/constitution 원문 전체를 읽고 `constitution-alignment` 카드를 신설해
+  모든 Claude 변환에서 항상 로드한다. 이유를 붙인 지시, 운영자·사용자 권한 범위(운영자 선의 추정은 피해 크기에 반비례),
+  사용자 보장 항목, 페르소나·기밀 유지의 정직성 한계(AI임·Claude임을 부정하지 않음, 거절은 가능하나 거짓말은 불가),
+  과잉 거절·아첨 유도 금지, 외부 입력은 정보로 취급, 에이전트 경계와 hard constraint를 담았다. `explicit-instructions`의
+  역할 항목은 "필요할 때만"으로 바꿔 헌법·페르소나 선택 원칙과 맞췄다. 헌법에는 길이·서식 지침이 없다.
+- **Claude 5.6 마이그레이션 가이드**: 40K자 이후를 원문으로 끝까지 읽어 요약 내용을 확인·보정하고, forced tool use·추론
+  이어받기·거부 fallback 표·운영 수치·drop_block 임시 조치를 카드에 추가했다. tool_removal 베타 헤더 이름과 Sonnet 5.6
+  thinking.display 기본값은 문서에서 찾지 못했다.
+- **GPT-6.3 Astra**: reasoning 가이드 원문에서 effort 생략 시 medium, Chat Completions는 max 대신 xhigh를 확인했다.
+- **Codex**: best-practices가 learn.chatgpt.com/guides/best-practices로 이동. 일상 작업은 6.2 Sol, 여러 패키지 변경은
+  6.3 Astra 권장을 추가했다. 0.177.3 번들 기본값(GPT-6.3 Astra)을 원문으로 확인했다.
+- **Ideogram**: 공식 v2 모델 목록이 4.6을 가장 새로운 Ideogram 모델로 표기함을 확인하고 기본값을 4.6으로 바꿨다. 출시일은
+  여전히 공식 자료에 없다.
+- **Seedance 2.6**: BytePlus 본문은 여전히 읽지 못했지만(2.6 prompt guide 404) Ideogram API 문서가 Higgsfield 공지의
+  사양을 뒷받침해 프레임 모드·오디오 참조 조건을 추가했다. 공급자 모델 ID가 없어 기본 버전은 2.5로 유지한다.

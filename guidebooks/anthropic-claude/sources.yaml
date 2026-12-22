@@ -1,5 +1,13 @@
 model: anthropic-claude
 sources:
+  - url: https://www.anthropic.com/constitution
+    covers: [constitution-alignment, explicit-instructions]
+    fetched: "2026-12-22"
+    note: "원문 전체(113,083자) 3회 분할 열람. 페이지 머리글 'December 2026'. 길이·서식 지침은 없음. 'Updating Claude's constitution'(12/21) 글과 GitHub CHANGELOG는 미열람"
+  - url: https://www.anthropic.com/news/claude-new-constitution
+    covers: [constitution-alignment]
+    fetched: "2026-12-22"
+    note: "2026-01-22 발표문: 네 가지 핵심 속성과 우선순위, 규칙보다 이유를 설명하는 방식, CC0 1.0"
   - url: https://platform.claude.com/docs/en/models/opus-5-6/overview
     covers: [claude-5-6-runtime]
     fetched: "2026-12-22"
@@ -15,7 +23,7 @@ sources:
   - url: https://platform.claude.com/docs/en/models/opus-5-6/migration-guide
     covers: [claude-5-6-runtime]
     fetched: "2026-12-22"
-    note: "앞 약 40K/118K자만 원문, 나머지는 요약 기반"
+    note: "12/22 40K~118K자 원문 재확인(요약 내용 확인·보정). 0~40K자는 첫 열람의 원문 일부"
   - url: https://platform.claude.com/docs/en/models/sonnet-5-6/overview
     covers: [claude-5-6-runtime]
     fetched: "2026-12-22"
@@ -29,7 +37,7 @@ sources:
   - url: https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide
     covers: [claude-5-6-runtime]
     fetched: "2026-12-22"
-    note: "앞 약 40K/90K자만 원문, 나머지는 요약 기반"
+    note: "12/22 40K~90K자 원문 재확인. tool_removal 베타 헤더 이름과 Sonnet 5.6 thinking.display 기본값은 읽은 범위에 없음"
   - url: https://platform.claude.com/docs/en/models/overview
     covers: [opus-5-5-runtime, fable-5-runtime]
     fetched: "2026-12-10"

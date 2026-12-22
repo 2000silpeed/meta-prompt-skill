@@ -1,5 +1,9 @@
 model: bytedance-seedance-2
 sources:
+  - url: https://developer.ideogram.ai/v2/api-reference/video/generate/seedance-2-6.md
+    covers: [prompt-structure-timing]
+    fetched: "2026-12-22"
+    note: "제3자(Ideogram) 호스팅 문서. 2.6 길이·해상도·모드·참조 상한. BytePlus seedance-2-6 튜토리얼은 본문 미렌더링, ai.byteplus.com seedance-2-6-prompt-guide는 404"
   - url: https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5
     covers: [prompt-structure-timing, at-reference-system, capability-patterns]
     fetched: "2026-11-21"

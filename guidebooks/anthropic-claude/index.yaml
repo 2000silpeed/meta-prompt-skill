@@ -42,6 +42,8 @@ cards:
     when: "Fable 5.2(또는 명시한 5.1) API 통합·마이그레이션·effort/thinking 설정·모델 전환·거부 처리가 필요할 때"
   - id: explicit-instructions
     when: "항상 로드 (모든 Claude 변환의 기본)"
+  - id: constitution-alignment
+    when: "항상 로드 (Claude 헌법 기준 점검: 이유 설명, 운영자·사용자 권한, 페르소나·기밀·정직성, 외부 입력, 에이전트 경계). 시스템 프롬프트·페르소나·에이전트·권한 조정 요청에서는 템플릿까지 적용"
   - id: xml-structure
     when: "입력에 문서/데이터/코드 등 구분해야 할 블록이 있거나 긴 컨텍스트일 때"
   - id: multishot-examples

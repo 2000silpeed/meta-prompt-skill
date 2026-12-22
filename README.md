@@ -128,7 +128,7 @@ $meta-prompt를 적용해서 이 요청을 Codex용으로 최적화한 뒤 구�
 |---|---|---|
 | `openai-gpt-5` | GPT-6.3 Astra · GPT-6.2 Astra · GPT-6.2 Sol · GPT-6.1 Sol · GPT-6.1 Terra · GPT-6 Luna / GPT-5.x | 텍스트 LLM |
 | `openai-codex` | Codex CLI/IDE (태스크 프롬프트·AGENTS.md; 어려운 작업은 GPT-6.3 Astra(미설정 계정의 새 대화 기본), 일상 작업은 GPT-6.2 Sol; Terra는 시각 이해·글쓰기·화면 조작, CLI 0.159.0+) | 코딩 에이전트 |
-| `anthropic-claude` | Claude Opus 5.6 / Sonnet 5.6 / Haiku 5.5 / Fable 5.2 (Opus·Sonnet 5.5, Fable 5.1 유지) | 텍스트 LLM |
+| `anthropic-claude` | Claude Opus 5.6 / Sonnet 5.6 / Haiku 5.5 / Fable 5.2 (Opus·Sonnet 5.5, Fable 5.1 유지) — Claude 헌법 기준 점검 카드 포함 | 텍스트 LLM |
 | `z-ai-glm` | GLM-5.4 / GLM-5.3 / GLM-5.3-Flash (MIT 오픈웨이트) / GLM-5.3-FlashX | 텍스트 LLM / 코딩 에이전트 |
 | `google-gemini` | Gemini Helium / 4 Neon / 4 Hydrogen / 4 Carbon / 4 Argon (12/15 은퇴, Carbon으로 라우팅) / 3.8 Flash / 3.5 Flash-Lite | 텍스트 LLM |
 | `alibaba-qwen` | Qwen4-Max / Qwen4-35B-A3B (오픈소스) / Qwen3.8-Max / Flash / 오픈웨이트 | 텍스트 LLM |

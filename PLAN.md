@@ -248,8 +248,8 @@ Recraft V4.1 등)은 등록하지 않았다. 생성 품질 A/B와 신모델 대�
   Sonnet 5.6은 thinking을 끌 수 없음, append-only 대화, schema_enforcement_failed, 두 프롬프팅 가이드의 증상→처방을 담았다.
   버전 없는 Opus/Sonnet은 5.6으로 해석하고 명시한 5.5는 유지한다.
 - **GPT**: GPT-6.3 Astra(12/11) — 한도·effort 값·가격, 6.2 Astra 이전(Pro·Ultrafast 미지원), persistent reasoning(beta),
-  오디오 입력·video_read 툴. gpt-6.2-cyber(12/21)는 제한 접근 별칭으로만 등록. 공식 페이지의 '모르면 6.3 Astra' 권장이 있지만
-  단가가 Sol의 4배라 기본값은 `gpt-6.2-sol`을 유지하고 버전 없는 Astra만 6.3으로 해석한다.
+  오디오 입력·video_read 툴. gpt-6.2-cyber(12/21)는 제한 접근 별칭으로만 등록. 공식 페이지의 '모르면 6.3 Astra' 권장에 따라
+  기본값을 `gpt-6.3-astra`로 옮겼다(사용자 결정). 단가가 Sol의 4배라 비용이 중요하면 `gpt-6.2-sol`을 제안하도록 남겼다.
 - **Codex**: CLI 0.178.0(12/15)부터 미설정 계정의 새 대화가 GPT-6.3 Astra로 시작. 선택 기준(어려운 작업 6.3 Astra, 일상 6.2 Sol),
   기본 컨텍스트(272K/500K, 최대 872K), Persistent mode, 12/23 GPT-5.6 자동 전환을 추가.
 - **Gemini**: Gemini Helium(12/18 GA) — latest-model의 권장 출발 모델이자 Hydrogen 후속이라 기본값을 `gemini-helium`으로 옮겼다.

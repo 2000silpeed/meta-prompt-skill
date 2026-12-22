@@ -1,5 +1,35 @@
 model: anthropic-claude
 sources:
+  - url: https://platform.claude.com/docs/en/models/opus-5-6/overview
+    covers: [claude-5-6-runtime]
+    fetched: "2026-12-22"
+    note: "ID·가격·기본 effort medium·1M/128K·지식 컷오프 2026-10·은퇴 2027-12-21 이후"
+  - url: https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6
+    covers: [claude-5-6-runtime]
+    fetched: "2026-12-22"
+    note: "5.5 대비 breaking change와 동작 차이"
+  - url: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6
+    covers: [claude-5-6-runtime]
+    fetched: "2026-12-22"
+    note: "원문 전체. effort 보정과 증상→처방, 서브에이전트 절은 없음"
+  - url: https://platform.claude.com/docs/en/models/opus-5-6/migration-guide
+    covers: [claude-5-6-runtime]
+    fetched: "2026-12-22"
+    note: "앞 약 40K/118K자만 원문, 나머지는 요약 기반"
+  - url: https://platform.claude.com/docs/en/models/sonnet-5-6/overview
+    covers: [claude-5-6-runtime]
+    fetched: "2026-12-22"
+  - url: https://platform.claude.com/docs/en/models/sonnet-5-6/whats-new-sonnet-5-6
+    covers: [claude-5-6-runtime]
+    fetched: "2026-12-22"
+  - url: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6
+    covers: [claude-5-6-runtime]
+    fetched: "2026-12-22"
+    note: "원문 전체. thinking-off 이전, 증상→처방"
+  - url: https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide
+    covers: [claude-5-6-runtime]
+    fetched: "2026-12-22"
+    note: "앞 약 40K/90K자만 원문, 나머지는 요약 기반"
   - url: https://platform.claude.com/docs/en/models/overview
     covers: [opus-5-5-runtime, fable-5-runtime]
     fetched: "2026-12-10"

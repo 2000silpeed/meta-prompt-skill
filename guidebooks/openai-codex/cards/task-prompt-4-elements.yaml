@@ -1,9 +1,13 @@
 id: task-prompt-4-elements
 model: openai-codex
 topic: "태스크 프롬프트 4요소 — Goal, Context, Constraints, Done when"
-verification: partial   # 2026-11-21 GPT-6.2 Astra·Sol 출시·모델 ID·카탈로그 항목 대조(모델 페이지·whats-new·changelog); 10/28 Terra 선택·CLI 조건 확인; 기존 태스크 프롬프트 지침은 10/14 검증 유지. 6.2의 effort·CLI 최소 버전은 미확인
+verification: partial   # 12/22 GPT-6.3 Astra 추가·새 대화 기본값(CLI 0.178.0 원문)·모델 페이지 선택 기준·컨텍스트 대조, best-practices 페이지는 404; 2026-11-21 GPT-6.2 Astra·Sol 출시·모델 ID·카탈로그 항목 대조(모델 페이지·whats-new·changelog); 10/28 Terra 선택·CLI 조건 확인; 기존 태스크 프롬프트 지침은 10/14 검증 유지. 6.2의 effort·CLI 최소 버전은 미확인
 last_verified: "2026-11-21"
 rules:
+  - "2026-12-22 확인: GPT-6.3 Astra(gpt-6.3-astra, 2026-12-11)가 Codex에 추가됐고, CLI 0.178.0(2026-12-15)부터 모델을 설정하지 않은 자격 있는 개인·비즈니스 계정의 새 대화는 GPT-6.3 Astra로 시작한다. Codex 모델 페이지는 코드·앱·리서치 전반의 지속적 추론이 필요한 어려운 작업은 6.3 Astra, 일상 코딩·글쓰기·여러 자료 종합은 GPT-6.2 Sol을 권한다. 6.3 Astra는 빠른 1차 시도에 Light(설정값 low)부터 시작하라고 한다."
+  - "Codex의 기본 컨텍스트는 GPT-6.3 Astra 272,000, GPT-6.2 Sol 500,000 토큰이며 model_context_window로 최대 872,000까지 늘릴 수 있다. 큰 저장소 맥락을 한 번에 넣는 프롬프트는 이 한도를 전제로 범위를 나눈다."
+  - "ChatGPT 데스크톱 앱에서 GPT-6.3 Astra를 고르면 reasoning 슬라이더 옆 ∞ 버튼으로 Persistent mode를 켤 수 있다(토큰 사용이 크게 늘어남). 사용자가 원할 때만 권한다."
+  - "2026-12-02 대부분의 사용자 선택기에서 GPT-5.6 Sol·Terra가 빠졌고, 12/23부터 해당 스레드는 다음 메시지에서 GPT-5.6 Sol→GPT-6.2 Sol, GPT-5.6 Terra→GPT-6.1 Terra로 자동 전환된다(Daybreak Blue·UAE 추론 거주 워크스페이스 예외). 저장된 설정·태스크에 5.6을 쓰고 있으면 이전 대상을 알린다."
   - "복잡한 태스크는 Goal(무엇을 바꾸거나 만들 것인가) / Context(관련 파일·문서·에러) / Constraints(지킬 표준·아키텍처·금지) / Done when(완료 기준)을 기본 골격으로 쓴다. 단순한 요청에 불필요한 항목이나 고정 서식을 강제하지 않는다."
   - "한 번의 실행에 한 태스크만. 무관한 요청은 별도 실행으로 분리한다."
   - "파일 참조는 경로:줄번호로 (src/app.ts:42). file:// 나 vscode:// URI는 쓰지 않는다."

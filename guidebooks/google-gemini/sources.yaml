@@ -1,5 +1,12 @@
 model: google-gemini
 sources:
+  - url: https://aistudio.google.com/docs/whats-new-gemini-helium
+    covers: [gemini-3-runtime]
+    fetched: "2026-12-22"
+    note: "Hydrogen 후속, thinking 5단계(기본 high), 모델 선택 기준, 이전 체크리스트. 별도 프롬프트 작성 절은 없음"
+  - url: https://aistudio.google.com/docs/models/gemini-helium
+    covers: [gemini-3-runtime]
+    fetched: "2026-12-22"
 # 2026-11-16 기준 ai.google.dev/gemini-api/docs/* 는 aistudio.google.com/docs/* 로 301 이동한다.
   - url: https://aistudio.google.com/docs/models/gemini-4-neon
     covers: [gemini-3-runtime, iteration-parameters]

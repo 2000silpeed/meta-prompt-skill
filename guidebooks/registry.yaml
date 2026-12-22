@@ -1,33 +1,33 @@
 # meta-prompt 가이드북 레지스트리 — 항상 로드되는 유일한 파일. 극소로 유지할 것.
 version: 1
-updated: "2026-12-10"
+updated: "2026-12-22"
 staleness_days: 30   # last_verified가 이보다 오래되면 사용 시 경고 (차단 아님)
 fallback: _generic   # 미등록 모델 요청 시 사용할 범용 가이드북 디렉토리
 
 models:
   - id: openai-gpt-5
-    label: "OpenAI GPT-6.2 (Astra / Sol) / GPT-6.1 (Sol / Terra) / GPT-6 Luna / GPT-5.x"
+    label: "OpenAI GPT-6.3 Astra / GPT-6.2 (Astra / Sol) / GPT-6.1 (Sol / Terra) / GPT-6 Luna / GPT-5.x"
     type: text-llm
     provider: OpenAI
-    aliases: [gpt-6.2, gpt6.2, gpt-6.2-astra, gpt6.2-astra, gpt-6.2-sol, gpt6.2-sol, gpt-6.1, gpt6.1, gpt-6.1-sol, gpt6.1-sol, gpt-6.1-terra, gpt6.1-terra, 테라, gpt-6, gpt6, gpt-6-astra, astra, 아스트라, gpt-6-sol, gpt-6-luna, gpt-6-cyber, gpt-6-rosalind, gpt, gpt-5, gpt5, gpt-5.1, gpt-5.4, gpt-5.5, gpt-5.6, gpt-5.6-sol, gpt5.6-sol, sol, gpt-5.6-terra, terra, gpt-5.6-luna, luna, chatgpt, openai]
+    aliases: [gpt-6.3, gpt6.3, gpt-6.3-astra, gpt6.3-astra, gpt-6.2-cyber, gpt-6.2, gpt6.2, gpt-6.2-astra, gpt6.2-astra, gpt-6.2-sol, gpt6.2-sol, gpt-6.1, gpt6.1, gpt-6.1-sol, gpt6.1-sol, gpt-6.1-terra, gpt6.1-terra, 테라, gpt-6, gpt6, gpt-6-astra, astra, 아스트라, gpt-6-sol, gpt-6-luna, gpt-6-cyber, gpt-6-rosalind, gpt, gpt-5, gpt5, gpt-5.1, gpt-5.4, gpt-5.5, gpt-5.6, gpt-5.6-sol, gpt5.6-sol, sol, gpt-5.6-terra, terra, gpt-5.6-luna, luna, chatgpt, openai]
     last_verified: "2026-10-12"
-    verification: partial   # 12/10 changelog(최신 12/06 SDK 공지)·models 목록 재확인(요약): 신규 텍스트 모델 없음; 11/28 changelog(최신 11/24)·latest-model 재확인: 신규 텍스트 모델 없음; 11/21 GPT-6.2 Astra·Sol(11/17) 모델 페이지·changelog·reasoning·latest-model 대조; 10/28 Terra, 11/09 Cyber·Rosalind 별칭. 6.1 Terra·Luna와 기존 GPT-5.x는 이전 검증 유지
+    verification: partial   # 12/22 GPT-6.3 Astra(12/11)·gpt-6.2-cyber(12/21) 모델 페이지·latest-model·persistent reasoning 원문 대조; 12/10 changelog(최신 12/06 SDK 공지)·models 목록 재확인(요약): 신규 텍스트 모델 없음; 11/28 changelog(최신 11/24)·latest-model 재확인: 신규 텍스트 모델 없음; 11/21 GPT-6.2 Astra·Sol(11/17) 모델 페이지·changelog·reasoning·latest-model 대조; 10/28 Terra, 11/09 Cyber·Rosalind 별칭. 6.1 Terra·Luna와 기존 GPT-5.x는 이전 검증 유지
 
   - id: openai-codex
-    label: "OpenAI Codex (CLI/IDE 코딩 에이전트 / GPT-6.2 Sol 권장)"
+    label: "OpenAI Codex (CLI/IDE 코딩 에이전트 / GPT-6.3 Astra·GPT-6.2 Sol)"
     type: coding-agent
     provider: OpenAI
     aliases: [codex, codex-cli, 코덱스, agents-md, agents.md]
     last_verified: "2026-10-14"
-    verification: partial   # 12/10 Codex changelog(12/09 CLI 0.175.0까지, 요약) 재확인: 신규 모델·기본값 변경 없음, 12/02 선택기에서 GPT-5.6 Sol·Terra 제거(카드에 해당 항목 없음); 11/28 Codex changelog(11/24 CLI 0.172.0) 재확인: 신규 모델·기본값 변경 없음; 11/21 GPT-6.2 Sol 기본·Astra 선택 기준(best-practices·models·whats-new) 대조; 다른 카드는 이전 검증 유지
+    verification: partial   # 12/22 changelog(최신 12/17 CLI 0.179.0)·models 확인: GPT-6.3 Astra 추가, 0.178.0부터 미설정 계정의 새 대화 기본, 12/23 GPT-5.6 자동 전환; 12/10 Codex changelog(12/09 CLI 0.175.0까지, 요약) 재확인: 신규 모델·기본값 변경 없음, 12/02 선택기에서 GPT-5.6 Sol·Terra 제거(카드에 해당 항목 없음); 11/28 Codex changelog(11/24 CLI 0.172.0) 재확인: 신규 모델·기본값 변경 없음; 11/21 GPT-6.2 Sol 기본·Astra 선택 기준(best-practices·models·whats-new) 대조; 다른 카드는 이전 검증 유지
 
   - id: anthropic-claude
-    label: "Anthropic Claude (Opus 5.5 / Sonnet 5.5 / Haiku 5.5 / Fable 5.2 / Fable 5.1)"
+    label: "Anthropic Claude (Opus 5.6 / Sonnet 5.6 / Haiku 5.5 / Fable 5.2 / Opus·Sonnet 5.5 / Fable 5.1)"
     type: text-llm
     provider: Anthropic
-    aliases: [sonnet-5.5, sonnet5.5, sonnet-5-5, claude-sonnet-5-5, claude-sonnet-5.5, haiku-5.5, haiku5.5, haiku-5-5, claude-haiku-5-5, claude-haiku-5.5, opus-5.5, opus5.5, opus-5-5, claude-opus-5-5, claude-opus-5.5, claude, opus, opus-5, sonnet, haiku, fable, claude-fable, fable-5.2, fable5.2, fable-5-2, claude-fable-5-2, claude-fable-5.2, fable-5, fable5, fable-5.1, fable5.1, claude-fable-5-1, mythos, mythos-5.2, mythos-5-2, claude-mythos-5-2, mythos-5-1, 페이블, 미토스, anthropic]
+    aliases: [opus-5.6, opus5.6, opus-5-6, claude-opus-5-6, claude-opus-5.6, sonnet-5.6, sonnet5.6, sonnet-5-6, claude-sonnet-5-6, claude-sonnet-5.6, sonnet-5.5, sonnet5.5, sonnet-5-5, claude-sonnet-5-5, claude-sonnet-5.5, haiku-5.5, haiku5.5, haiku-5-5, claude-haiku-5-5, claude-haiku-5.5, opus-5.5, opus5.5, opus-5-5, claude-opus-5-5, claude-opus-5.5, claude, opus, opus-5, sonnet, haiku, fable, claude-fable, fable-5.2, fable5.2, fable-5-2, claude-fable-5-2, claude-fable-5.2, fable-5, fable5, fable-5.1, fable5.1, claude-fable-5-1, mythos, mythos-5.2, mythos-5-2, claude-mythos-5-2, mythos-5-1, 페이블, 미토스, anthropic]
     last_verified: "2026-10-12"
-    verification: partial   # 12/10 release notes(최신 12/09)·models overview 재확인(요약): 신모델 없음, 11/30 Sonnet 4.5 은퇴(가이드북 범위 밖); 11/28 release notes(최신 11/23)·models overview 재확인: 신모델 없음; 11/09 Fable 5.2 런타임·증상 처방 카드 검증; 5.5 카드는 10/12, 공통 카드는 이전 검증 유지
+    verification: partial   # 12/22 Opus 5.6·Sonnet 5.6(12/21) overview·whats-new·prompting 가이드 원문, migration guide 일부 대조, 권장 출발 모델 Opus 5.6으로 변경; 12/10 release notes(최신 12/09)·models overview 재확인(요약): 신모델 없음, 11/30 Sonnet 4.5 은퇴(가이드북 범위 밖); 11/28 release notes(최신 11/23)·models overview 재확인: 신모델 없음; 11/09 Fable 5.2 런타임·증상 처방 카드 검증; 5.5 카드는 10/12, 공통 카드는 이전 검증 유지
 
   - id: z-ai-glm
     label: "Z.ai GLM (GLM-5.4 / GLM-5.3 / GLM-5.3-Flash / GLM-5.3-FlashX — agentic coding)"
@@ -38,12 +38,12 @@ models:
     verification: partial   # 12/10 GLM-5.4 추가(공식 모델 페이지·가격표 원문; 릴리스 노트에는 없어 출시일 확인 불가); 11/28 release notes(최신 08/26)·glm-5.3 페이지 재확인: 신모델 없음; 11/21 FlashX 추가·5.3 계열 thinking 비활성 불가 재확인; 10/27 Coding Plan 제한; 함수 호출·구조화 출력은 기존 검증 유지
 
   - id: google-gemini
-    label: "Google Gemini (4 Neon / 4 Hydrogen / 4 Carbon / 4 Argon(12/15 은퇴→Carbon) / 3.8 Flash)"
+    label: "Google Gemini (Helium / 4 Neon / 4 Hydrogen / 4 Carbon / 4 Argon(12/15 은퇴→Carbon) / 3.8 Flash)"
     type: text-llm
     provider: Google
-    aliases: [gemini-4-neon, gemini4-neon, neon, 네온, gemini-4-hydrogen, gemini4-hydrogen, hydrogen, 하이드로젠, gemini-4-carbon, gemini4-carbon, carbon, 카본, gemini-4-argon, gemini4-argon, gemini-4, gemini4, argon, 아르곤, gemini, gemini-3.8, gemini-3.8-flash, gemini-3.7, gemini-3.6, gemini-3.5, gemini-3.1-pro, gemini-3, google, vertex]
+    aliases: [gemini-helium, helium, 헬륨, gemini-4-neon, gemini4-neon, neon, 네온, gemini-4-hydrogen, gemini4-hydrogen, hydrogen, 하이드로젠, gemini-4-carbon, gemini4-carbon, carbon, 카본, gemini-4-argon, gemini4-argon, gemini-4, gemini4, argon, 아르곤, gemini, gemini-3.8, gemini-3.8-flash, gemini-3.7, gemini-3.6, gemini-3.5, gemini-3.1-pro, gemini-3, google, vertex]
     last_verified: "2026-10-14"
-    verification: partial   # 12/10 changelog(최신 12/08) 원문 재확인: 텍스트 신모델 없음, Argon deprecated(12/15부터 Carbon으로 자동 라우팅) 반영; 11/28 changelog(최신 11/19)·models 재확인: 신모델 없음; 11/21 Gemini 4 Neon(11/18 GA) 모델 페이지·thinking·changelog 대조(샘플링 미확인); 11/16 Carbon·Hydrogen 런타임·파라미터 카드; 구조·구조화 출력은 이전 검증 유지
+    verification: partial   # 12/22 changelog(최신 12/18) 원문: Gemini Helium(12/18 GA) 모델 페이지·whats-new·latest-model 대조, 권장 출발 모델 Helium으로 변경; 12/10 changelog(최신 12/08) 원문 재확인: 텍스트 신모델 없음, Argon deprecated(12/15부터 Carbon으로 자동 라우팅) 반영; 11/28 changelog(최신 11/19)·models 재확인: 신모델 없음; 11/21 Gemini 4 Neon(11/18 GA) 모델 페이지·thinking·changelog 대조(샘플링 미확인); 11/16 Carbon·Hydrogen 런타임·파라미터 카드; 구조·구조화 출력은 이전 검증 유지
 
   - id: alibaba-qwen
     label: "Alibaba Qwen (Qwen4-Max / Qwen4-35B-A3B / Qwen3.8-Max / Flash — hybrid thinking, 에이전트·코딩)"
@@ -65,9 +65,9 @@ models:
     label: "DeepSeek (V4.1-Flash / deepseek-flash)"
     type: text-llm
     provider: DeepSeek
-    aliases: [deepseek-v4.1, deepseek-v4.1-flash, deepseek-v4.1-flash-1017, deepseek-flash, deepseek, deepseek-v4, deepseek-v4-pro, deepseek-v4-flash, deepseek-chat, deepseek-reasoner, 딥시크]
+    aliases: [deepseek-v4.1, deepseek-v4.1-flash, deepseek-v4.1-flash-1214, deepseek-v4.1-flash-1017, deepseek-flash, deepseek, deepseek-v4, deepseek-v4-pro, deepseek-v4-flash, deepseek-chat, deepseek-reasoner, 딥시크]
     last_verified: "2026-10-14"
-    verification: partial   # 12/10 updates(최신 여전히 11/13, 요약) 재확인: 신모델 없음; 11/28 updates(최신 11/13)·chat completion 레퍼런스 재확인: 신모델 없음; 11/21 V4.1-Flash-1017 스냅샷과 11/13 웹 검색·URL 읽기 도구 반영; V4-Pro 라우팅 상충은 런타임 카드 참조
+    verification: partial   # 12/22 updates(최신 12/14)·1214 공지·pricing·thinking 가이드: V4.1-Flash-1214(ID 동일) 반영; 12/10 updates(최신 여전히 11/13, 요약) 재확인: 신모델 없음; 11/28 updates(최신 11/13)·chat completion 레퍼런스 재확인: 신모델 없음; 11/21 V4.1-Flash-1017 스냅샷과 11/13 웹 검색·URL 읽기 도구 반영; V4-Pro 라우팅 상충은 런타임 카드 참조
 
   - id: moonshot-kimi
     label: "Moonshot Kimi (K3.1 Pro / Highspeed — API·에이전트)"
@@ -118,7 +118,7 @@ models:
     verification: partial   # 12/10 seed.bytedance.com 앞부분·ModelArk 내비게이션(요약): 신모델 없음, 5.5 Pro 미출시; 11/28 5.5 튜토리얼(11/27 갱신) 재확인: 신모델 없음, 5.5 Pro 미출시; 11/21 Seedream 5.5(11/09) 발표·BytePlus 튜토리얼 대조, 5.5 Pro는 미출시; 5.0 Pro/Flash는 10/27 유지, 품질 A/B 미확인
 
   - id: bytedance-seedance-2
-    label: "Seedance 2.x (2.5 / 2.5 Flash — 30초 원테이크 + 네이티브 오디오 / 2.0)"
+    label: "Seedance 2.x (2.6 / 2.6 Flash / 2.5 / 2.5 Flash — 30초 원테이크 + 네이티브 오디오 / 2.0)"
     type: media-video
     provider: ByteDance
     aliases: [seedance, seedance-2, seedance-2.5, seedance-2.5-flash, seedance2.5-flash, seedance-2-5-flash, 시댄스, jimeng, 즉몽, dreamina]
@@ -131,4 +131,4 @@ models:
     provider: Higgsfield
     aliases: [higgsfield, 힉스필드, cinema-studio]
     last_verified: "2026-10-14"
-    verification: partial   # 12/10 changelog 상단(구조화 데이터)·카탈로그 list 기계 대조로 FLUX 3.1 Image·Nano Banana 3·Happy Wan/Prime 추가, Seedream 5.5 4K 반영(get 미호출); 11/28 changelog 상단·카탈로그 get으로 MAGI-2(Sand AI 영상) 추가; 11/21 changelog·카탈로그 목록으로 신규 영상·이미지 항목(Seedance 2.5 Flash·Kling Image 4.0 등) 추가; 카탈로그 전 항목 대조는 아님. 전용 프롬프트 카드는 검증 범위 별도
+    verification: partial   # 12/22 changelog(최신 12/19)로 FLUX 3.1 Video·Kling 4.5 Preview·Muse Video/Image 2·Seedance 2.6/Flash 추가(카탈로그 미대조); 12/10 changelog 상단(구조화 데이터)·카탈로그 list 기계 대조로 FLUX 3.1 Image·Nano Banana 3·Happy Wan/Prime 추가, Seedream 5.5 4K 반영(get 미호출); 11/28 changelog 상단·카탈로그 get으로 MAGI-2(Sand AI 영상) 추가; 11/21 changelog·카탈로그 목록으로 신규 영상·이미지 항목(Seedance 2.5 Flash·Kling Image 4.0 등) 추가; 카탈로그 전 항목 대조는 아님. 전용 프롬프트 카드는 검증 범위 별도

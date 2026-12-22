@@ -2,9 +2,21 @@ model: openai-gpt-5
 # refresh 시 이 URL들을 WebFetch로 재확인하고 변경된 카드만 수정한다.
 # 2026-11-21 미확인(이번 세션에서 열지 않음, 기존 날짜 유지): gpt-6.1-terra 외 기존 model 페이지(gpt-6-astra, gpt-6.1-sol, gpt-6-sol, gpt-6-luna, gpt-5.6-sol — 2026-10-12 기준), learn.chatgpt.com/docs/models, cookbook 2종, platform prompt-engineering, codex/prompting, gpt-6-cyber 페이지.
 sources:
+  - url: https://developers.openai.com/api/docs/models/gpt-6.3-astra
+    covers: [gpt-6]
+    fetched: "2026-12-22"
+    note: "한도·effort 값(기본값 미기재)·가격·엔드포인트·툴"
+  - url: https://developers.openai.com/api/docs/guides/persistent-reasoning
+    covers: [gpt-6]
+    fetched: "2026-12-22"
+  - url: https://developers.openai.com/api/docs/models/gpt-6.2-cyber
+    covers: [gpt-6]
+    fetched: "2026-12-22"
   - url: https://developers.openai.com/api/docs/guides/latest-model
     covers: [gpt-6]
-    fetched: "2026-11-21"
+    # 12/22 재확인: GPT-6.3 Astra 기준으로 갱신, 6.2 Astra 이전·프롬프트 정리 지침
+    fetched: "2026-12-22"
+    previous_fetched: "2026-11-21"
     note: "11/21 재확인: GPT-6.2 Astra·Sol 권장 구도, 새 integration medium 시작, none·minimal은 low로 이전, GPT-6.2부터 top-level instructions가 input 뒤에 붙음, developer 메시지 캐시 권고. GPT-6.1 Sol 대체 문구는 없음. 이전 10/28: GPT-6.1 Terra 선택·effort·이전 비교와 툴 호환성"
   - url: https://developers.openai.com/api/docs/models/gpt-6.2-astra
     covers: [gpt-6]

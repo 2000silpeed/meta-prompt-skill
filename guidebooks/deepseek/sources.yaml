@@ -1,5 +1,9 @@
 model: deepseek
 sources:
+  - url: https://api-docs.deepseek.com/news/news261214/
+    covers: [v4-thinking-and-params]
+    fetched: "2026-12-22"
+    note: "V4.1-Flash-1214, ID deepseek-flash 유지·호출 불변; pricing·thinking_mode 가이드도 같은 날 재확인"
   - url: https://api-docs.deepseek.com/guides/thinking_mode
     covers: [v4-thinking-and-params, agentic-and-output]
     fetched: "2026-09-03"

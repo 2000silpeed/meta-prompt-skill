@@ -1,10 +1,17 @@
 id: gpt-6
 model: openai-gpt-5
-topic: "GPT-6.2 Astra / Sol · GPT-6.1 Sol / Terra · GPT-6 Luna — 선택과 프롬프트 적용"
-verification: partial   # 11/21 GPT-6.2 Astra·Sol 신규: 모델 페이지 2종·changelog(11/17)·reasoning·latest-model 가이드 대조. GPT-6.1 Terra·Luna·Chat Completions 세부와 기존 운영 권장은 이번에 재확인하지 않아 이전 검증 유지 (10/28 Terra, 11/09 Cyber·Rosalind)
+topic: "GPT-6.3 Astra · GPT-6.2 Astra / Sol · GPT-6.1 Sol / Terra · GPT-6 Luna — 선택과 프롬프트 적용"
+verification: partial   # 12/22 GPT-6.3 Astra(12/11) 모델 페이지·latest-model·persistent-reasoning 가이드·changelog 원문 대조, gpt-6.2-cyber(12/21) 모델 페이지; 11/21 GPT-6.2 Astra·Sol 신규: 모델 페이지 2종·changelog(11/17)·reasoning·latest-model 가이드 대조. GPT-6.1 Terra·Luna·Chat Completions 세부와 기존 운영 권장은 이번에 재확인하지 않아 이전 검증 유지 (10/28 Terra, 11/09 Cyber·Rosalind)
 last_verified: "2026-11-21"
 rules:
-  - "최고 역량은 gpt-6.2-astra, 일상 업무·코딩·에이전트 균형은 gpt-6.2-sol, 시각 이해·정밀한 화면 조작·자연스러운 글쓰기는 gpt-6.1-terra, 반복·대량 작업은 gpt-6-luna를 검토한다. 사용자 지정 gpt-6-astra·gpt-6.1-sol·gpt-6-sol·gpt-5.6-terra 등 구버전은 유지한다."
+  - "GPT-6.3 Astra(gpt-6.3-astra, 2026-12-11)는 복잡한 코딩·시각 디자인·리서치용 추론 모델이며 OpenAI 모델 페이지는 '어디서 시작할지 모르면 GPT-6.3 Astra'를 권한다. 비용 대비 균형은 GPT-6.2 Sol($2/$10 per 1M)이고 6.3 Astra는 입력 $8·출력 $40(272K 초과 입력 구간은 $16/$60)이다. 컨텍스트 1,050,000(입력 최대 922,000), 최대 출력 128,000, 입력 텍스트·이미지·오디오, 출력 텍스트, 지식 컷오프 2026-05-18. Responses·Chat Completions·Batch를 지원하고 Realtime·이미지·오디오 엔드포인트·파인튜닝은 지원하지 않는다."
+  - "GPT-6.3 Astra의 reasoning.effort는 low/medium/high/xhigh/max다. 기본값과 권장 시작값은 API 문서에 없다; Codex 문서는 빠른 1차 시도에 Light(low)를 권한다. 문서에 없는 기본값을 단정하지 않는다."
+  - "GPT-6.2 Astra에서 옮길 때는 model만 gpt-6.3-astra로 바꾸고 대부분의 설정·툴·effort를 유지할 수 있다. 단 6.3 Astra는 Pro mode와 Ultrafast를 지원하지 않으므로 reasoning.mode: pro를 제거하고 service_tier ultrafast는 fast로 바꾸거나 뺀다(Agents API 저장 에이전트는 model과 같은 요청에서 tier를 바꿔야 한다)."
+  - "GPT-6.3 Astra 프롬프트는 기존 프롬프트에서 시작해 서식·코딩 스타일·프론트엔드 디자인에 관한 광범위한 지시를 하나씩 빼며 같은 과제·같은 reasoning 설정으로 비교한다(latest-model 가이드). 장시간 작업에서 짧은 진행 코멘트를 약 60초마다 보내게 하거나, 사용자가 반박할 때 근거가 유효하면 입장을 지키게 하는 Codex 시스템 프롬프트 발췌가 출발점으로 제시된다."
+  - "Persistent reasoning(beta, Responses API)은 GPT-6.3 Astra가 한 과제에 max effort보다 오래(최대 24시간) 일하게 한다: background: true, hosted clock 툴, reasoning.experimental.persistent.deadline: \"24h\"를 주고 reasoning effort는 지정하지 않는다(둘을 같은 요청에 쓸 수 없음). Conversations API·truncation·Responses 멀티에이전트와 함께 쓸 수 없고 토큰 사용이 크게 늘며, 기한 초과 시 status incomplete(reasoning_deadline_exceeded)다. 사용자가 명시적으로 요청한 장기 과제에만 쓴다."
+  - "GPT-6.3 Astra는 Responses API에서 오디오를 전사 없이 input_audio로 직접 받고, video_read 툴({type: video_read, execution: server})로 영상의 어느 구간을 볼지 스스로 골라 살핀다. 영상·음성 과제 프롬프트에는 확인할 내용과 답에 시각(timestamp)·근거를 표기하라는 요구를 넣는다."
+  - "gpt-6.2-cyber(2026-12-21)는 승인된 보안 연구용 제한 접근 모델이다(Daybreak Red와 별도 승인, Responses API 전용, 텍스트 입출력). gpt-6-cyber와 같이 사용자가 이 모델과 접근 권한을 명시할 때만 타깃으로 삼는다. *-healthcare 구성(gpt-6.3-astra-healthcare 등, 2026-12-11)도 자격이 있는 고객 전용이므로 자동 라우팅하지 않는다."
+  - "(11/21 기준, 12/11부터 최고 역량은 위 GPT-6.3 Astra) 최고 역량은 gpt-6.2-astra, 일상 업무·코딩·에이전트 균형은 gpt-6.2-sol, 시각 이해·정밀한 화면 조작·자연스러운 글쓰기는 gpt-6.1-terra, 반복·대량 작업은 gpt-6-luna를 검토한다. 사용자 지정 gpt-6-astra·gpt-6.1-sol·gpt-6-sol·gpt-5.6-terra 등 구버전은 유지한다."
   - "GPT-6.2 Astra(gpt-6.2-astra)와 GPT-6.2 Sol(gpt-6.2-sol)은 2026-11-17 Responses API 공지에 등장한 신규 모델이다. 컨텍스트 1,050,000 토큰(입력 최대 922,000), 최대 출력 128,000 토큰. Chat Completions·Responses·Batch를 지원하지만 Realtime·Assistants·파인튜닝·이미지·음성 엔드포인트는 지원되지 않는다. 툴 호출은 Responses API가 필요하며 웹·파일 검색, 코드 인터프리터, 컴퓨터 사용, MCP, 툴 검색 등을 쓴다. 최신 구조의 근거는 모델 페이지와 changelog다."
   - "GPT-6.2 Astra·Sol은 reasoning.effort로 none을 보내면 거부된다. 지원 effort 값 목록과 기본값은 두 모델 페이지에 없어 확인하지 못했다. latest-model 가이드는 새 integration을 medium으로 시작하고, none·minimal을 쓰던 호출은 low로 바꾸라고 한다. 6.1 Sol 기준 목록을 그대로 옮기지 말고 문서에 명시된 값만 쓴다. 'minimal'의 6.2 지원 여부도 문서에 없다."
   - "GPT-6.2부터 Responses API의 top-level instructions는 input 뒤에 붙는다(latest-model 가이드). 재사용되는 고정 지시는 input 첫 항목의 developer 메시지에 두어야 프롬프트 캐시 대상이 되고, instructions는 이번 요청에만 적용되는 개발자 지침에 쓴다."

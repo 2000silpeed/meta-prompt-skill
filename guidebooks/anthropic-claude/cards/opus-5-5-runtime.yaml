@@ -4,7 +4,7 @@ topic: "Claude Opus 5.5 런타임 — 최신 기본 모델의 ID·thinking·effo
 verification: verified   # 2026-10-12 Anthropic Platform 모델 개요·Opus 5.5 마이그레이션 가이드 대조
 last_verified: "2026-10-12"
 rules:
-  - "대부분의 워크로드는 Claude Opus 5.5를 기본으로 시작한다. API 모델 ID는 claude-opus-5-5이며 날짜 suffix가 없는 고정 ID다. 1M 토큰 컨텍스트, 최대 출력 128K, adaptive thinking 상시 on이다."
+  - "2026-12-21부터 공식 권장 출발점은 Opus 5.6(claude-5-6-runtime 카드)이다. 이 카드는 Opus 5.5를 명시했을 때 쓴다. Claude Opus 5.5의 API 모델 ID는 claude-opus-5-5이며 날짜 suffix가 없는 고정 ID다. 1M 토큰 컨텍스트, 최대 출력 128K, adaptive thinking 상시 on이다."
   - "thinking은 생략하거나 {type: adaptive}만 보낼 수 있다. disabled와 수동 budget_tokens는 400이므로 thinking 깊이는 output_config.effort로 조절한다. 지원 단계는 low/medium/high/xhigh/max이며 기본은 medium이다."
   - "tool_choice는 auto(기본) 또는 none만 사용한다. any/tool 강제 호출은 400이므로 auto + strict tool use/structured outputs와 프롬프트의 사용 조건으로 대체한다. temperature/top_p/top_k 비기본값과 assistant prefill도 거부된다."
   - "모든 응답에 thinking 블록이 먼저 올 수 있고 max_tokens는 thinking과 텍스트를 합친 한도다. content 블록을 type으로 선택하고, 툴 루프에서는 thinking 블록을 편집·재정렬·삭제하지 않고 그대로 되돌려 보낸다."

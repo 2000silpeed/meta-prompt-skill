@@ -238,3 +238,28 @@ Recraft V4.1 등)은 등록하지 않았다. 생성 품질 A/B와 신모델 대�
 
 검증 범위: 위 항목과 관련 카드만 고쳤고 registry `last_verified`는 유지했다(전체 카드를 재확인한 가이드북 없음). 수정한 카드의 `last_verified`만 12/10으로 올렸다.
 11/28의 "다음 refresh 후보"(DeepSeek safety_check, Grok xhigh 처리 등)는 이번 요청 범위가 아니라 다루지 않았다. 생성 품질 A/B와 `/meta-prompt eval`은 실행하지 않았다.
+
+## 2026-12-22 모델 갱신
+
+12/10 이후 공개된 모델을 공식 changelog·모델 페이지로 확인했다(서브에이전트 WebFetch, 핵심 사실은 원문 인용으로 대조).
+
+- **Claude**: Opus 5.6·Sonnet 5.6(2026-12-21) 반영. `claude-5-6-runtime` 카드를 신설했다 — 공식 권장 출발 모델이
+  Opus 5.6으로 바뀌어 기본값을 `claude-opus-5-6`으로 옮겼다. 두 모델 모두 기본 effort medium(Sonnet은 5.5의 high에서 하향),
+  Sonnet 5.6은 thinking을 끌 수 없음, append-only 대화, schema_enforcement_failed, 두 프롬프팅 가이드의 증상→처방을 담았다.
+  버전 없는 Opus/Sonnet은 5.6으로 해석하고 명시한 5.5는 유지한다.
+- **GPT**: GPT-6.3 Astra(12/11) — 한도·effort 값·가격, 6.2 Astra 이전(Pro·Ultrafast 미지원), persistent reasoning(beta),
+  오디오 입력·video_read 툴. gpt-6.2-cyber(12/21)는 제한 접근 별칭으로만 등록. 공식 페이지의 '모르면 6.3 Astra' 권장이 있지만
+  단가가 Sol의 4배라 기본값은 `gpt-6.2-sol`을 유지하고 버전 없는 Astra만 6.3으로 해석한다.
+- **Codex**: CLI 0.178.0(12/15)부터 미설정 계정의 새 대화가 GPT-6.3 Astra로 시작. 선택 기준(어려운 작업 6.3 Astra, 일상 6.2 Sol),
+  기본 컨텍스트(272K/500K, 최대 872K), Persistent mode, 12/23 GPT-5.6 자동 전환을 추가.
+- **Gemini**: Gemini Helium(12/18 GA) — latest-model의 권장 출발 모델이자 Hydrogen 후속이라 기본값을 `gemini-helium`으로 옮겼다.
+  Gemini 4 계열 중 유일하게 minimal 지원, 이전 시 영상·PDF 기본 처리 변경, Neon 계획 + Helium 실행 조합, 2027-01-12 캐시 쓰기 단가.
+- **DeepSeek**: V4.1-Flash-1214(12/14, ID `deepseek-flash` 유지)와 thinking·샘플링 파라미터 제약.
+- **Higgsfield·Seedance**: FLUX 3.1 Video, Kling 4.5 Preview, Muse Video/Image 2, Seedance 2.6/2.6 Flash를 라우팅 카드에 추가.
+  Seedance 2.6은 Higgsfield 공지만 근거라 기본 버전은 2.5로 둔다.
+
+변경 없음: Grok(12월 신모델 없음), GLM(공식 노트 최신 08/26), Kimi(신규 없음, K2.x 12월 말 은퇴는 기존 카드에 있음),
+Qwen(12/10 Ling-3.2-Air 등 파트너 모델만, Qwen 신모델 없음), GPT Image, FLUX 이미지, Nano Banana, Seedream(12/14 Seed3D 3.0만).
+확인 못함: Ideogram 뉴스(403), BytePlus Seedance 2.6 본문(렌더링 안 됨), Claude 5.6 migration guide 후반부(요약만),
+GPT-6.3 Astra의 API 기본 effort(문서 미기재), Codex best-practices(404). last_verified 날짜는 바꾸지 않았고, 생성 A/B와
+`/meta-prompt eval`은 실행하지 않았다.

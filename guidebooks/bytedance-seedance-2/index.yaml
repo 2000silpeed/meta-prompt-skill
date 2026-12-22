@@ -1,5 +1,5 @@
 model: bytedance-seedance-2
-label: "Seedance 2.x (2.5 / 2.5 Flash / 2.0)"
+label: "Seedance 2.x (2.6 / 2.6 Flash 신규 · 2.5 / 2.5 Flash / 2.0)"
 output_language: english-prompt   # 프롬프트는 영어, 해설은 한국어
 
 slots:

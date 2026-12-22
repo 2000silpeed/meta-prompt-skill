@@ -1,0 +1,22 @@
+{
+  "score_A": 9,
+  "score_B": 7,
+  "preferred": "A",
+  "rationale": "두 응답 모두 기준선 기록, 테스트 불가침, 동작 보존, MIGRATION.md 상태 파일, 리프부터의 변환 순서 같은 핵심 구조를 잘 갖췄습니다. A는 몇 가지 점에서 더 실용적입니다. 빌드한 서버를 띄워 헬스체크와 export 목록을 대조하는 검증 단계가 있고, 멈춤 조건을 '서로 다른 접근 3회'처럼 모델이 실제로 판단할 수 있는 기준으로 정했습니다. 이어가기 메시지도 바로 쓸 수 있게 제공합니다. 실행 설정 조언(effort 기본 medium, end_turn을 완료로 보지 않기, 자동 continuation 2~3회 제한)도 공식 자료와 일치합니다. B는 ESM 전환 위험, .env 보호, @ts-ignore 대신 @ts-expect-error 사용 같은 좋은 세부가 있지만, '30분 이상'처럼 모델이 측정하기 어려운 조건이 있고 무인 실행 설정 안내가 없으며 문장이 다소 장황합니다.",
+  "mapping": {
+    "A": "with_skill",
+    "B": "without_skill_iter1"
+  },
+  "runs": {
+    "with_skill": "with_skill",
+    "without_skill_iter1": "without_skill_iter1"
+  },
+  "references": [
+    "guidebooks/anthropic-claude/cards/opus-5-5-runtime.yaml"
+  ],
+  "preferred_config": "with_skill",
+  "scores": {
+    "with_skill": 9,
+    "without_skill_iter1": 7
+  }
+}
